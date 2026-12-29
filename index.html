@@ -1,0 +1,2089 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<meta name="description" content="Omobowale Williams, founder of Omowilly, is a brand and business builder for eCommerce founders. Shopify and eCommerce development, branding, marketing, email, SEO, TikTok Shop, coaching and lead generation.">
+<link rel="icon" type="image/png" href="assets/omowilly-logo.png">
+<link rel="apple-touch-icon" href="assets/omowilly-logo.png">
+<title>Omowilly — Brand &amp; Business Builder for eCommerce Founders</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>
+/* Load brand fonts without blocking first paint: a dynamically inserted
+   stylesheet never holds up rendering, so a slow or hanging font
+   connection can no longer leave the page blank. Text paints instantly
+   in the system fallback stack and swaps when the fonts arrive. */
+(function(){var l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap';document.head.appendChild(l);})();
+</script>
+<style>
+:root{
+  --black:#000000; --purple:#6610A6; --purple-deep:#4a0b7a; --purple-bright:#8b3fd1;
+  --purple-soft:#c08bff; --purple-tint:#f1e8fa; --purple-tint2:#e3d2f5; --white:#ffffff;
+  --bg:#ffffff; --ink:#0d0a12; --muted:#554d63; --line:#e6def0; --card:#faf7fd;
+  --radius:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#000}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{animation:none!important;transition:none!important} }
+body{margin:0;font-family:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+h1,h2,h3,.display{font-family:"Space Grotesk","Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.08;letter-spacing:-.01em;margin:0}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+button,input{font:inherit}
+button{cursor:pointer;min-height:40px}
+:focus-visible{outline:3px solid var(--purple-bright);outline-offset:3px;border-radius:6px}
+.page[hidden]{display:none}
+
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:50;background:var(--black);color:var(--white);border-bottom:1px solid #241733}
+.nav-in{display:flex;align-items:center;gap:22px;min-height:66px}
+.wordmark{font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:1.18rem;letter-spacing:.02em;text-decoration:none;display:flex;align-items:center;gap:10px;padding:8px 0;color:#fff}
+.wordmark .mark{width:40px;height:40px;border-radius:11px;background:#000;display:block;flex:none;object-fit:cover;border:1px solid #4a3566}
+.wordmark small{display:block;font-family:"Manrope",sans-serif;font-weight:600;font-size:.62rem;letter-spacing:.24em;text-transform:uppercase;color:#c9a8ec;line-height:1}
+.nav-links{display:flex;gap:2px;margin-left:auto}
+.nav-links a{text-decoration:none;font-weight:700;font-size:.95rem;color:#cfc3e2;padding:10px 14px;border-radius:10px}
+.nav-links a:hover{background:#1d1230;color:#fff}
+.nav-links a[aria-current="page"]{background:var(--purple);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;text-decoration:none;font-weight:800;border-radius:999px;padding:13px 24px;font-size:.98rem;border:2px solid transparent;transition:transform .15s ease,background .15s ease,border-color .15s ease;text-align:center}
+.btn:hover{transform:translateY(-1px)}
+.btn-purple{background:var(--purple);color:#fff}
+.btn-purple:hover{background:var(--purple-bright)}
+.btn-ghost{background:transparent;color:#fff;border-color:#4a3566}
+.btn-ghost:hover{border-color:#c9a8ec}
+.btn-white{background:#fff;color:var(--purple-deep)}
+.btn-dark{background:var(--black);color:#fff}
+.btn-outline{background:transparent;color:var(--purple);border-color:var(--purple-tint2)}
+.btn-outline:hover{border-color:var(--purple)}
+.nav .btn{padding:10px 20px;margin-left:6px;white-space:nowrap}
+@media(max-width:880px){
+  .nav-in{flex-wrap:wrap;gap:0 14px;padding-top:8px}
+  .nav .btn{margin-left:auto;padding:9px 16px;font-size:.9rem}
+  .nav-links{order:3;width:100%;margin:6px 0 10px;display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+  .nav-links a{text-align:center;padding:10px 2px;font-size:.88rem}
+}
+
+/* ---------- page hero (inner pages) ---------- */
+.page-hero{background:var(--black);color:#fff;position:relative;overflow:hidden}
+.page-hero::before{content:"";position:absolute;inset:auto -200px -340px auto;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(102,16,166,.55),rgba(102,16,166,0) 65%)}
+.page-hero-in{padding-top:64px;padding-bottom:70px;position:relative}
+.page-hero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin:20px 0 16px;max-width:52rem}
+.page-hero h1 .accent{color:var(--purple-soft)}
+.page-hero .lede{color:#d8cfe6;font-size:1.1rem;max-width:40rem}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#d9bfff;border:1px solid #3d2560;background:#150b24;border-radius:999px;padding:8px 15px}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:#b57ef0;flex:none}
+
+/* ---------- home hero ---------- */
+.hero{background:var(--black);color:#fff;overflow:hidden;position:relative}
+.hero::before{content:"";position:absolute;inset:auto -180px -320px auto;width:640px;height:640px;border-radius:50%;background:radial-gradient(circle,rgba(102,16,166,.55),rgba(102,16,166,0) 65%)}
+.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center;padding-top:72px;padding-bottom:84px;position:relative}
+.hero h1{font-size:clamp(2.5rem,5.6vw,4.25rem);font-weight:700;margin:24px 0 20px}
+.hero h1 .accent{color:var(--purple-soft)}
+.hero .lede{font-size:1.14rem;color:#d8cfe6;max-width:34rem}
+.hero .lede strong{color:#fff}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin:32px 0 26px}
+.hero-note{color:#a99bc0;font-size:.94rem;display:flex;gap:10px;align-items:flex-start;max-width:32rem}
+.hero-note strong{color:#fff}
+.hero-note a{color:#d9bfff;font-weight:800}
+@media(max-width:920px){ .hero-grid{grid-template-columns:1fr;padding-top:52px;padding-bottom:64px;gap:44px} }
+
+/* mock storefront */
+.mock{background:#fff;color:#14101c;border-radius:22px;box-shadow:0 34px 80px rgba(0,0,0,.55);overflow:hidden;text-align:left}
+.mock-bar{display:flex;align-items:center;gap:7px;background:#f3eef9;padding:11px 16px;border-bottom:1px solid #e6def0}
+.mock-bar i{width:11px;height:11px;border-radius:50%;background:#d8cbe9;display:block;flex:none}
+.mock-bar i:first-child{background:var(--purple)}
+.mock-url{margin-left:10px;background:#fff;border:1px solid #e6def0;border-radius:8px;font-size:.78rem;font-weight:700;color:#6b5f80;padding:4px 12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mock-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 22px 4px}
+.mock-logo{font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:1.05rem}
+.mock-menu{display:flex;gap:16px;font-size:.8rem;font-weight:700;color:#5c5170;align-items:center}
+.mock-menu span:last-child{background:var(--black);color:#fff;border-radius:999px;padding:5px 13px;white-space:nowrap}
+.mock-hero{padding:18px 22px 6px;display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:center}
+.mock-hero h3{font-size:1.55rem}
+.mock-hero p{font-size:.86rem;color:#5c5170;margin:8px 0 14px}
+.mock-cta{display:inline-block;background:var(--purple);color:#fff;font-weight:800;font-size:.82rem;border-radius:999px;padding:9px 18px}
+.mock-img{border-radius:16px;min-height:168px;display:grid;place-items:center;color:#fff;font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;text-align:center;padding:16px}
+.mock-products{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:18px 22px 22px}
+.mock-prod{border:1px solid #eee5f7;border-radius:14px;padding:10px;min-width:0}
+.mock-thumb{border-radius:10px;height:74px;display:grid;place-items:center;font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:1.3rem;color:var(--purple-deep);margin-bottom:9px}
+.mock-prod b{font-size:.82rem;display:block;line-height:1.3}
+.mock-prod span{font-size:.8rem;color:var(--purple);font-weight:800}
+.mock-prod small{display:block;color:#8a7d9e;font-size:.72rem;font-weight:700}
+.hero-visual{position:relative}
+.chip{position:absolute;background:#fff;color:#1c1429;font-weight:800;font-size:.82rem;border-radius:999px;padding:9px 16px;box-shadow:0 14px 34px rgba(0,0,0,.4);display:flex;gap:8px;align-items:center;z-index:2}
+.chip i{width:9px;height:9px;border-radius:50%;background:var(--purple);flex:none}
+.chip-a{top:-16px;left:26px}
+.chip-b{bottom:128px;right:-6px}
+.chip-c{bottom:-16px;left:34px}
+@media(max-width:560px){ .chip-b{display:none} .mock-menu span:not(:last-child){display:none} .mock-hero{grid-template-columns:1fr} .mock-img{min-height:120px} .mock-products{gap:9px;padding:14px 14px 16px} .mock-hero,.mock-head{padding-left:16px;padding-right:16px} }
+
+/* ---------- strip ---------- */
+.strip{background:var(--purple);color:#fff}
+.strip-in{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:center;padding-top:18px;padding-bottom:18px;font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:600;font-size:.98rem;text-align:center}
+.strip-in span{display:flex;align-items:center;gap:30px}
+.strip-in span::after{content:"◆";font-size:.55rem;opacity:.65}
+.strip-in span:last-child::after{content:""}
+
+/* ---------- sections ---------- */
+section{padding:84px 0}
+.sec-head{max-width:46rem;margin-bottom:44px}
+.kicker{font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--purple)}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.9rem);margin:14px 0 14px}
+.sec-head p{color:var(--muted);font-size:1.06rem}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+@media(max-width:640px){ section{padding:60px 0} }
+
+/* pillars */
+.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.pillar{border:1px solid var(--line);border-radius:24px;padding:32px;background:var(--bg);display:flex;flex-direction:column}
+.pillar.core{background:var(--black);color:#fff;border-color:var(--black)}
+.pillar .p-num{font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:.92rem;color:var(--purple);letter-spacing:.1em}
+.pillar.core .p-num{color:var(--purple-soft)}
+.pillar h3{font-size:1.65rem;margin:12px 0 10px}
+.pillar>p{color:var(--muted);font-size:.99rem;margin-bottom:20px}
+.pillar.core>p{color:#d8cfe6}
+.pillar ul{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:9px}
+.pillar li{display:flex;gap:11px;align-items:flex-start;font-size:.97rem}
+.pillar li::before{content:"✓";color:var(--purple);font-weight:800;flex:none}
+.pillar.core li::before{color:var(--purple-soft)}
+.pillar .p-actions{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.pillar .p-link{font-weight:800;color:var(--purple);text-decoration:none;padding:10px 2px}
+.pillar.core .p-link{color:#d9bfff}
+.pillar .p-link:hover{text-decoration:underline}
+@media(max-width:820px){ .pillars{grid-template-columns:1fr} .pillar{padding:26px} }
+
+/* friction */
+.friction-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.friction{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--bg)}
+.friction .num{font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;color:var(--purple);font-size:.95rem}
+.friction h3{font-size:1.28rem;margin:12px 0 10px}
+.friction p{color:var(--muted);font-size:.98rem}
+@media(max-width:860px){ .friction-grid{grid-template-columns:1fr} }
+
+/* self check */
+.check-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:start}
+.check-options{display:flex;flex-wrap:wrap;gap:11px}
+.check-opt{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:12px 20px;font-weight:700;font-size:.95rem;text-align:left}
+.check-opt[aria-pressed="true"]{background:var(--purple);border-color:var(--purple);color:#fff}
+.check-result{background:var(--black);color:#fff;border-radius:var(--radius);padding:32px;position:sticky;top:120px}
+.check-result h3{font-size:1.45rem;margin-bottom:12px}
+.check-result p{color:#cfc3e2;margin-bottom:16px}
+.check-result ul{margin:0 0 24px;padding-left:20px;color:#e9e1f5;display:grid;gap:8px}
+.check-result .btn{width:100%}
+@media(max-width:920px){ .check-grid{grid-template-columns:1fr} .check-result{position:static} }
+
+/* process + tools */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{border-radius:var(--radius);padding:30px 26px;background:var(--bg);border:1px solid var(--line)}
+.step .step-num{font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:2.4rem;color:var(--purple-tint2);line-height:1}
+.step h3{font-size:1.22rem;margin:16px 0 10px}
+.step p{color:var(--muted);font-size:.96rem}
+@media(max-width:980px){ .steps{grid-template-columns:repeat(2,1fr)} }
+@media(max-width:560px){ .steps{grid-template-columns:1fr} }
+.tool-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tool-group{border:1px solid var(--line);border-radius:var(--radius);padding:28px;background:var(--bg)}
+.tool-group h3{font-size:1.12rem;margin-bottom:18px}
+.tool-chips{display:flex;flex-wrap:wrap;gap:9px}
+.tool-chips span{background:var(--purple-tint);border:1px solid var(--purple-tint2);border-radius:999px;padding:8px 15px;font-weight:700;font-size:.9rem}
+@media(max-width:860px){ .tool-groups{grid-template-columns:1fr} }
+
+/* ---------- services catalogue ---------- */
+.search-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:14px}
+.search-box{flex:1 1 280px;display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 8px 6px 20px}
+.search-box:focus-within{border-color:var(--purple)}
+.search-box svg{flex:none;color:var(--purple)}
+.search-box input{flex:1;min-width:0;border:0;background:transparent;color:var(--ink);font-size:1rem;padding:9px 0;outline:none}
+.search-box input::placeholder{color:var(--muted)}
+.search-clear{border:0;background:var(--purple-tint);color:var(--purple-deep);font-weight:800;border-radius:999px;padding:9px 16px;font-size:.88rem}
+.search-tools{display:flex;gap:10px;flex-wrap:wrap}
+.tool-btn{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:11px 20px;font-weight:800;font-size:.92rem}
+.tool-btn:hover{border-color:var(--purple)}
+.search-status{color:var(--muted);font-size:.95rem;margin-bottom:26px;min-height:1.5em}
+.search-status strong{color:var(--ink)}
+.cat{border-top:1px solid var(--line)}
+.cat:last-of-type{border-bottom:1px solid var(--line)}
+.cat[hidden]{display:none}
+.cat summary{list-style:none;display:grid;grid-template-columns:56px 1fr auto;gap:18px;align-items:center;padding:26px 6px;cursor:pointer;min-height:44px}
+.cat summary::-webkit-details-marker{display:none}
+.cat .c-num{font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;color:var(--purple);font-size:1.05rem}
+.cat h3{font-size:clamp(1.22rem,2.6vw,1.65rem)}
+.cat .c-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.cat .c-tag{color:var(--muted);font-size:.95rem}
+.pillar-chip{display:inline-block;background:var(--purple-tint);border:1px solid var(--purple-tint2);color:var(--purple-deep);font-weight:800;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:4px 11px}
+.core-chip{background:var(--purple);border-color:var(--purple);color:#fff}
+.cat .plus{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;font-size:1.3rem;font-weight:600;color:var(--purple);transition:transform .2s ease;flex:none}
+.cat[open] .plus{transform:rotate(45deg);background:var(--purple);color:#fff;border-color:var(--purple)}
+.cat-body{padding:2px 6px 32px 74px}
+.cat-body ul{margin:0 0 24px;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:10px 28px;max-width:56rem}
+.cat-body li{padding-left:26px;position:relative;color:var(--muted)}
+.cat-body li::before{content:"✓";position:absolute;left:0;color:var(--purple);font-weight:800}
+.cat-body li[hidden]{display:none}
+.cat-body li mark{background:var(--purple-tint2);color:inherit;border-radius:3px;padding:0 2px}
+@media(max-width:640px){ .cat summary{grid-template-columns:38px 1fr auto;gap:12px} .cat-body{padding-left:50px} .cat-body ul{grid-template-columns:1fr} }
+.no-results{border:1.5px dashed var(--purple-tint2);border-radius:var(--radius);padding:36px 28px;text-align:center;color:var(--muted)}
+.no-results[hidden]{display:none}
+.no-results h3{color:var(--ink);font-size:1.3rem;margin-bottom:10px}
+.no-results .btn{margin-top:20px}
+
+/* ---------- concepts ---------- */
+.concept-note{display:flex;gap:12px;align-items:flex-start;background:var(--purple-tint);border:1px solid var(--purple-tint2);border-radius:16px;padding:18px 20px;margin-bottom:30px;font-size:.98rem}
+.concept-note b{color:var(--purple-deep)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.tab{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:11px 22px;font-weight:800;font-size:.95rem}
+.tab[aria-selected="true"]{background:var(--black);color:#fff;border-color:var(--black)}
+.concept-panel{display:none;grid-template-columns:1.08fr .92fr;gap:42px;align-items:center}
+.concept-panel.active{display:grid}
+.concept-panel .mock{box-shadow:0 24px 60px rgba(40,10,80,.22);border:1px solid var(--line)}
+.badge{display:inline-block;background:var(--purple);color:#fff;font-weight:800;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:6px 13px;margin-bottom:16px}
+.concept-copy h3{font-size:clamp(1.6rem,3vw,2.2rem);margin-bottom:14px}
+.concept-copy>p{color:var(--muted);margin-bottom:22px}
+.concept-copy ul{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:13px}
+.concept-copy li{display:flex;gap:12px;align-items:flex-start}
+.concept-copy li i{flex:none;width:24px;height:24px;border-radius:8px;background:var(--purple-tint);color:var(--purple);display:grid;place-items:center;font-style:normal;font-weight:800;font-size:.8rem;margin-top:2px}
+.concept-copy li span{color:var(--muted)}
+.concept-copy li b{color:var(--ink)}
+@media(max-width:920px){ .concept-panel{grid-template-columns:1fr;gap:30px} }
+
+/* ---------- about ---------- */
+.about-band{background:var(--black);color:#fff}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:center}
+.about-band .kicker{color:var(--purple-soft)}
+.about-band h2{font-size:clamp(2rem,4.4vw,3.1rem);margin:14px 0 18px}
+.about-band p{color:#d8cfe6;font-size:1.05rem;margin-bottom:16px}
+.about-card{border:1px solid #34234f;border-radius:24px;padding:34px;background:#0d0716}
+.about-card .initials{width:74px;height:74px;border-radius:20px;background:var(--purple);display:grid;place-items:center;font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:1.7rem;margin-bottom:20px;color:#fff}
+.about-card h3{font-size:1.5rem;color:#fff}
+.about-card .role{color:var(--purple-soft);font-weight:800;margin:6px 0 18px}
+.about-card ul{list-style:none;margin:0;padding:0;display:grid;gap:11px;color:#d8cfe6}
+.about-card li{display:flex;gap:11px}
+.about-card li::before{content:"—";color:#8b3fd1;font-weight:800}
+@media(max-width:880px){ .about-grid{grid-template-columns:1fr;gap:34px} }
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+.contact-card{border:1px solid var(--line);border-radius:24px;padding:32px;background:var(--bg)}
+.contact-card.feature{background:var(--purple);border-color:var(--purple);color:#fff}
+.contact-card h3{font-size:1.4rem;margin-bottom:10px}
+.contact-card>p{color:var(--muted);margin-bottom:22px;font-size:.99rem}
+.contact-card.feature>p{color:#eadcff}
+.contact-card .btn{margin:0 10px 12px 0}
+.link-list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.link-list a{display:flex;align-items:center;gap:14px;text-decoration:none;padding:13px 14px;border-radius:14px;font-weight:700}
+.link-list a:hover{background:var(--purple-tint)}
+.link-list .l-ic{flex:none;width:38px;height:38px;border-radius:11px;background:var(--purple-tint);border:1px solid var(--purple-tint2);display:grid;place-items:center;font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;color:var(--purple-deep);font-size:.85rem}
+.link-list .l-name{display:block;line-height:1.3}
+.link-list .l-sub{display:block;color:var(--muted);font-size:.85rem;font-weight:600;overflow-wrap:anywhere}
+.link-list .l-arrow{margin-left:auto;color:var(--purple);font-weight:800;flex:none}
+@media(max-width:860px){ .contact-grid{grid-template-columns:1fr} .contact-card{padding:26px} }
+.email-line{font-size:clamp(1rem,3.4vw,1.25rem);font-weight:800;overflow-wrap:anywhere}
+.email-line a{color:#fff;text-decoration:none;border-bottom:2px solid rgba(255,255,255,.45)}
+.email-line a:hover{border-color:#fff}
+
+/* faq */
+.faq{border-top:1px solid var(--line)}
+.faq:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:24px 6px;font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:600;font-size:1.18rem;display:flex;justify-content:space-between;gap:18px;align-items:center;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--purple);font-size:1.5rem;flex:none}
+.faq[open] summary::after{content:"–"}
+.faq p{color:var(--muted);padding:0 6px 26px;max-width:46rem}
+.faq p a{color:var(--purple);font-weight:800}
+/* cta band */
+.cta{background:var(--purple);color:#fff;border-radius:30px;padding:64px 40px;text-align:center;position:relative;overflow:hidden}
+.cta::before{content:"";position:absolute;inset:-190px auto auto -140px;width:420px;height:420px;border-radius:50%;background:rgba(255,255,255,.12)}
+.cta h2{font-size:clamp(2rem,4.6vw,3.2rem);max-width:44rem;margin:0 auto 18px;position:relative}
+.cta p{color:#eadcff;max-width:38rem;margin:0 auto 32px;font-size:1.08rem;position:relative}
+.cta-actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;position:relative}
+.cta small{display:block;margin-top:22px;color:#d9bfff;font-weight:700;position:relative;overflow-wrap:anywhere}
+.cta small a{color:#fff}
+@media(max-width:640px){ .cta{padding:48px 24px} }
+
+/* ---------- footer ---------- */
+footer{background:var(--black);color:#b9aec9;padding:60px 0 calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.foot-grid{display:grid;grid-template-columns:1.3fr .8fr 1fr 1fr;gap:38px}
+.foot-brand p{max-width:24rem;font-size:.95rem;margin:14px 0 20px}
+.foot-email{color:#fff;font-weight:800;text-decoration:none;overflow-wrap:anywhere}
+.foot-email:hover{text-decoration:underline}
+footer h3{color:#fff;font-size:.95rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px}
+.foot-col{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.foot-col a{display:inline-block;color:#cfc3e2;text-decoration:none;font-weight:600;padding:7px 0}
+.foot-col a:hover{color:#fff;text-decoration:underline}
+.foot-base{border-top:1px solid #241733;margin-top:44px;padding-top:24px;font-size:.9rem;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:space-between}
+@media(max-width:980px){ .foot-grid{grid-template-columns:1fr 1fr} }
+@media(max-width:520px){ .foot-grid{grid-template-columns:1fr;gap:30px} }
+
+/* ============================================================
+   Premium refinement layer — black / purple / white editorial
+   ============================================================ */
+:root{
+  --ink:#0b0812; --muted:#57506a; --line:#e8e1f2; --card:#faf8fd;
+  --shadow-sm:0 1px 2px rgba(26,6,48,.05),0 8px 24px -12px rgba(26,6,48,.14);
+  --shadow-md:0 2px 4px rgba(26,6,48,.06),0 24px 48px -20px rgba(38,8,72,.28);
+  --shadow-lg:0 40px 90px -28px rgba(20,2,42,.55);
+  --ring:inset 0 0 0 1px rgba(102,16,166,.14);
+}
+::selection{background:var(--purple);color:#fff}
+body{letter-spacing:-.003em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.wrap{max-width:1220px;padding:0 28px}
+section{padding:104px 0}
+.page{animation:pageIn .5s cubic-bezier(.22,.8,.3,1) both}
+@keyframes pageIn{from{transform:translateY(12px)}to{transform:none}}
+
+/* nav — glass black, hairline purple */
+.nav{background:rgba(0,0,0,.88);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid rgba(139,63,209,.35)}
+.nav-in{min-height:74px;gap:26px}
+.wordmark{font-size:1.28rem;letter-spacing:-.01em}
+.wordmark .mark{width:42px;height:42px;border-radius:12px;background:#000;object-fit:cover;border:1px solid #4a3566;box-shadow:0 8px 20px -8px rgba(102,16,166,.9)}
+.nav-links a{padding:11px 17px;border-radius:999px;font-size:.96rem;transition:background .18s ease,color .18s ease}
+.nav-links a[aria-current="page"]{background:linear-gradient(145deg,#7a24c4,#55108f);box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 10px 24px -12px rgba(102,16,166,1)}
+
+/* buttons — consistent, tactile */
+.btn{padding:15px 29px;font-size:1rem;letter-spacing:-.01em;transition:transform .18s ease,box-shadow .18s ease,background .18s ease,border-color .18s ease}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn-purple{background:linear-gradient(160deg,#7d26c9,#55108f);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 16px 34px -14px rgba(102,16,166,.95)}
+.btn-purple:hover{background:linear-gradient(160deg,#8b3fd1,#6610A6);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 20px 40px -14px rgba(102,16,166,1)}
+.btn-white{box-shadow:0 16px 34px -16px rgba(0,0,0,.55)}
+.btn-ghost{border-color:rgba(217,191,255,.4)}
+.btn-ghost:hover{border-color:#d9bfff;background:rgba(102,16,166,.22)}
+.btn-dark{background:#0b0812;box-shadow:0 16px 34px -18px rgba(11,8,18,.8)}
+.btn-dark:hover{background:var(--purple-deep)}
+.btn-outline{border-color:#d9c8f2;background:var(--bg)}
+.btn-outline:hover{background:var(--purple-tint);border-color:var(--purple)}
+.nav .btn{padding:12px 23px}
+
+/* hero — editorial scale, fine grid, restrained glow */
+.hero,.page-hero{background:#000}
+.hero::before,.page-hero::before{inset:-320px -220px auto auto;width:760px;height:760px;background:radial-gradient(circle,rgba(102,16,166,.5),rgba(102,16,166,0) 62%)}
+.hero::after,.page-hero::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:76px 76px;
+  -webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+.hero-grid{padding-top:96px;padding-bottom:108px;gap:60px;z-index:1}
+.page-hero-in{padding-top:84px;padding-bottom:88px;z-index:1}
+.hero h1{font-size:clamp(2.9rem,6vw,4.9rem);letter-spacing:-.032em;font-weight:700;margin:28px 0 24px}
+.page-hero h1{font-size:clamp(2.5rem,5.4vw,4.1rem);letter-spacing:-.03em;margin:24px 0 20px}
+.hero h1 .accent,.page-hero h1 .accent{background:linear-gradient(92deg,#e3c8ff,#a55eea 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lede{font-size:1.2rem;line-height:1.65;color:#ddd2ee}
+.page-hero .lede{font-size:1.16rem;line-height:1.65}
+.eyebrow{background:rgba(102,16,166,.16);border-color:rgba(180,120,240,.45);letter-spacing:.18em;padding:9px 17px;backdrop-filter:blur(6px)}
+.hero-ctas{margin:38px 0 30px;gap:16px}
+.hero-note{font-size:.97rem;color:#b3a4cc}
+.hero-note a{color:#e3c8ff;text-decoration:underline;text-underline-offset:3px}
+
+/* storefront mockup — polished product shot */
+.mock{border-radius:26px;box-shadow:var(--shadow-lg),0 0 0 1px rgba(255,255,255,.14)}
+.concept-panel .mock{box-shadow:var(--shadow-md);border:1px solid var(--line)}
+.mock-bar{background:#f6f1fc;padding:13px 18px}
+.mock-url{border-radius:999px;padding:5px 14px}
+.mock-head{padding:20px 26px 6px}
+.mock-logo{letter-spacing:.04em}
+.mock-hero{padding:22px 26px 8px;gap:22px}
+.mock-hero h3{font-size:1.75rem;letter-spacing:-.02em}
+.mock-img{border-radius:18px;min-height:188px;box-shadow:inset 0 1px 0 rgba(255,255,255,.25)}
+.mock-cta{text-decoration:none;box-shadow:0 12px 26px -12px rgba(102,16,166,.9);transition:transform .18s ease,background .18s ease}
+.mock-cta:hover{background:var(--purple-bright);transform:translateY(-1px)}
+.mock-products{padding:20px 26px 26px;gap:16px}
+.mock-prod{border-radius:16px;padding:12px;transition:border-color .18s ease,transform .18s ease}
+.mock-prod:hover{border-color:#d9c8f2;transform:translateY(-2px)}
+.mock-thumb{height:84px;border-radius:12px}
+.chip{padding:10px 18px;box-shadow:0 18px 40px -14px rgba(0,0,0,.65);border:1px solid rgba(102,16,166,.16)}
+
+/* strip — quiet, tracked */
+.strip{background:linear-gradient(90deg,#4a0b7a,#6610A6 55%,#4a0b7a)}
+.strip-in{padding-top:20px;padding-bottom:20px;font-size:.86rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+
+/* section heads */
+.sec-head{max-width:50rem;margin-bottom:56px}
+.kicker{display:inline-flex;align-items:center;gap:12px;letter-spacing:.2em;font-size:.76rem}
+.kicker::before{content:"";width:34px;height:2px;background:var(--purple);border-radius:2px}
+.about-band .kicker::before{background:var(--purple-soft)}
+.sec-head h2{font-size:clamp(2.15rem,4.4vw,3.3rem);letter-spacing:-.028em;margin:18px 0 16px}
+.sec-head p{font-size:1.1rem;line-height:1.7}
+.alt{background:linear-gradient(180deg,var(--card),var(--bg));border-block:1px solid var(--line)}
+
+/* cards — refined surfaces, gentle lift */
+.pillar,.friction,.step,.tool-group,.contact-card{border-radius:26px;box-shadow:var(--shadow-sm);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.pillar:hover,.friction:hover,.step:hover,.tool-group:hover,.contact-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:#d9c8f2}
+.pillar{padding:38px}
+.pillar.core{background:linear-gradient(155deg,#160a26,#000 58%);border-color:#34234f;box-shadow:var(--shadow-md)}
+.pillar h3{font-size:1.85rem;letter-spacing:-.02em}
+.pillar .p-num{letter-spacing:.18em;font-size:.82rem}
+.friction{padding:34px}
+.friction h3{font-size:1.38rem;letter-spacing:-.015em}
+.step{padding:34px 30px}
+.step .step-num{font-size:2.9rem;letter-spacing:-.03em}
+.tool-group{padding:32px}
+.tool-chips span{padding:9px 16px;transition:border-color .18s ease,background .18s ease}
+.tool-chips span:hover{border-color:var(--purple);background:var(--bg)}
+
+/* self check */
+.check-opt{padding:14px 23px;transition:all .18s ease;box-shadow:var(--shadow-sm)}
+.check-opt:hover{border-color:var(--purple);transform:translateY(-1px)}
+.check-opt[aria-pressed="true"]{background:linear-gradient(160deg,#7d26c9,#55108f);box-shadow:0 14px 30px -14px rgba(102,16,166,.95)}
+.check-result{background:linear-gradient(160deg,#1a0b30,#000 70%);border:1px solid #34234f;border-radius:26px;padding:38px;box-shadow:var(--shadow-md);top:104px}
+.check-result h3{font-size:1.6rem;letter-spacing:-.02em}
+
+/* services catalogue */
+.search-box{padding:7px 8px 7px 22px;box-shadow:var(--shadow-sm);transition:border-color .18s ease,box-shadow .18s ease}
+.search-box:focus-within{box-shadow:0 0 0 4px rgba(102,16,166,.14)}
+.tool-btn{padding:13px 23px;transition:all .18s ease}
+.tool-btn:hover{background:var(--purple-tint)}
+.cat summary{padding:30px 10px;border-radius:14px;transition:background .18s ease}
+.cat summary:hover{background:var(--purple-tint)}
+.cat h3{letter-spacing:-.02em}
+.cat .plus{width:44px;height:44px}
+.cat-body li{color:var(--ink);opacity:.82}
+.no-results{border-radius:26px;padding:48px 32px}
+
+/* portfolio */
+.concept-note{border-radius:20px;padding:22px 24px;box-shadow:var(--shadow-sm)}
+.tabs{display:inline-flex;background:var(--purple-tint);border:1px solid var(--purple-tint2);border-radius:999px;padding:6px;gap:4px;margin-bottom:40px}
+.tab{border:0;background:transparent;padding:12px 24px;transition:all .18s ease}
+.tab:hover{color:var(--purple-deep)}
+.tab[aria-selected="true"]{background:linear-gradient(160deg,#7d26c9,#55108f);color:#fff;box-shadow:0 12px 26px -12px rgba(102,16,166,.95)}
+.concept-copy h3{letter-spacing:-.025em}
+.badge{background:linear-gradient(160deg,#7d26c9,#55108f);letter-spacing:.16em;padding:7px 15px}
+.portfolio-index{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+.pf-card{text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:9px;color:var(--ink);box-shadow:var(--shadow-sm);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.pf-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:#d9c8f2}
+.pf-cat{font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--purple)}
+.pf-title{font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:1.28rem;letter-spacing:-.015em;line-height:1.25}
+.pf-focus{color:var(--muted);font-size:.96rem;line-height:1.55}
+.pf-open{margin-top:auto;padding-top:10px;font-weight:800;color:var(--purple)}
+/* about + contact */
+.about-band{background:linear-gradient(180deg,#000,#12071f)}
+.about-card{border-radius:28px;padding:40px;background:linear-gradient(160deg,#170b2a,#0a0514);box-shadow:var(--shadow-md)}
+.about-card .initials{background:linear-gradient(145deg,#8b3fd1,#4a0b7a);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.contact-card{padding:38px}
+.contact-card.feature{background:linear-gradient(155deg,#7d26c9,#43097a 75%);border-color:#43097a;box-shadow:var(--shadow-md)}
+.contact-card.feature:hover{border-color:#43097a}
+.gmail-note{color:#f0e2ff;font-size:.97rem;line-height:1.65;margin-bottom:26px;max-width:26rem}
+.link-list a{border-radius:16px;transition:background .18s ease,transform .18s ease}
+.link-list a:hover{transform:translateX(4px)}
+.faq summary{font-size:1.28rem;letter-spacing:-.015em;padding:28px 8px}
+.faq summary:hover{color:var(--purple)}
+/* CTA band */
+.cta{background:linear-gradient(150deg,#7d26c9,#43097a 78%);border-radius:36px;padding:78px 48px;box-shadow:var(--shadow-md)}
+.cta h2{letter-spacing:-.028em}
+.cta small{color:#e9d6ff}
+
+/* footer */
+footer{background:#000;border-top:1px solid rgba(139,63,209,.3);padding-top:76px}
+.foot-email{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:800;text-decoration:none;border:1.5px solid rgba(217,191,255,.45);border-radius:999px;padding:12px 22px;transition:all .18s ease}
+.foot-email:hover{background:var(--purple);border-color:var(--purple);text-decoration:none;transform:translateY(-1px)}
+.foot-col a{padding:8px 0;transition:color .15s ease,transform .15s ease}
+.foot-col a:hover{text-decoration:none;transform:translateX(3px)}
+
+/* mobile */
+@media(max-width:920px){
+  .portfolio-index{grid-template-columns:1fr}
+  .hero-grid{padding-top:64px;padding-bottom:76px}
+}
+@media(max-width:880px){
+  .nav-in{min-height:0;padding-top:12px}
+  .nav .btn{padding:10px 17px;font-size:.88rem}
+  .nav-links{margin:10px 0 12px}
+  .nav-links a{padding:11px 2px}
+}
+@media(max-width:640px){
+  .wrap{padding:0 20px}
+  section{padding:68px 0}
+  .hero h1{font-size:2.65rem}
+  .page-hero-in{padding-top:56px;padding-bottom:60px}
+  .pillar,.contact-card{padding:28px}
+  .cta{padding:52px 26px;border-radius:28px}
+  .tabs{display:flex;width:100%}
+  .tab{flex:1;padding:12px 4px;font-size:.8rem;line-height:1.25}
+  .hero-ctas .btn{flex:1 1 auto}
+  .check-result{padding:30px}
+  .strip-in{letter-spacing:.16em;font-size:.78rem;gap:8px 20px}
+  .strip-in span{gap:20px}
+}
+
+/* ============================================================
+   Portfolio projects, footer icons, about portrait
+   ============================================================ */
+.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.work-card{border:1px solid var(--line);border-radius:28px;overflow:hidden;background:var(--bg);box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.work-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:#d9c8f2}
+.work-media{display:block;position:relative;overflow:hidden;background:#0d0716;aspect-ratio:16/10}
+.work-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s cubic-bezier(.22,.8,.3,1)}
+.work-card:hover .work-media img{transform:scale(1.04)}
+.work-flag{position:absolute;top:16px;left:16px;background:rgba(0,0,0,.82);color:#e9d6ff;border:1px solid rgba(217,191,255,.5);font-weight:800;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:7px 13px;backdrop-filter:blur(6px)}
+.work-body{padding:28px 30px 30px;display:flex;flex-direction:column;gap:10px;flex:1}
+.work-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.work-niche{background:var(--purple-tint);border:1px solid var(--purple-tint2);color:var(--purple-deep);font-weight:800;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:5px 12px}
+.work-body h3{font-size:1.7rem;letter-spacing:-.02em}
+.work-type{color:var(--muted);font-size:1rem;line-height:1.6}
+.work-visit{margin-top:auto;padding-top:14px;display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--purple);text-decoration:none}
+.work-visit .arr{transition:transform .18s ease}
+.work-visit:hover{text-decoration:underline;text-underline-offset:4px}
+.work-visit:hover .arr{transform:translate(2px,-2px)}
+.more-head{margin:76px 0 8px;max-width:44rem}
+.more-head h2{font-size:clamp(1.8rem,3.6vw,2.5rem);letter-spacing:-.025em;margin:16px 0 12px}
+.more-head p{color:var(--muted);font-size:1.05rem}
+.more-list{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 36px}
+.more-list li{border-top:1px solid var(--line);padding:20px 2px}
+.more-list b{font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:1.12rem;letter-spacing:-.01em;display:block;line-height:1.3}
+.more-list span{color:var(--muted);font-size:.94rem}
+@media(max-width:920px){ .work-grid{grid-template-columns:1fr} .more-list{grid-template-columns:repeat(2,1fr)} }
+@media(max-width:560px){ .more-list{grid-template-columns:1fr} .work-body{padding:24px} }
+
+/* about portrait */
+.about-card{padding:0;overflow:hidden}
+.about-portrait{position:relative;background:radial-gradient(120% 130% at 50% 0%,#8b3fd1 0%,#55108f 46%,#1c0733 100%);display:flex;align-items:flex-end;justify-content:center;min-height:340px;overflow:hidden}
+.about-portrait::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:linear-gradient(180deg,#000,transparent 85%);mask-image:linear-gradient(180deg,#000,transparent 85%)}
+.about-portrait img{position:relative;z-index:1;width:min(88%,420px);height:auto;display:block;margin-top:34px;filter:drop-shadow(0 24px 34px rgba(0,0,0,.45))}
+.about-card-body{padding:32px 38px 38px}
+@media(max-width:560px){ .about-portrait{min-height:290px} .about-card-body{padding:28px 26px 32px} }
+
+/* footer icon links */
+.foot-grid{grid-template-columns:1.5fr .7fr 1.1fr}
+.foot-cta p{color:#b9aec9;font-size:.95rem;margin-bottom:18px;max-width:20rem}
+.foot-icons{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.icon-link{position:relative;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:#e9e1f5;border:1.5px solid rgba(217,191,255,.38);background:rgba(102,16,166,.14);text-decoration:none;transition:background .18s ease,border-color .18s ease,transform .18s ease,color .18s ease}
+.icon-link svg{width:21px;height:21px;fill:currentColor;display:block}
+.icon-link:hover,.icon-link:focus-visible{background:var(--purple);border-color:var(--purple);color:#fff;transform:translateY(-3px)}
+.icon-link::after{content:attr(data-tip);position:absolute;bottom:calc(100% + 12px);left:50%;transform:translate(-50%,4px);background:#fff;color:#1c0733;font-weight:800;font-size:.78rem;letter-spacing:.01em;padding:7px 13px;border-radius:999px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .16s ease,transform .16s ease;box-shadow:0 14px 30px -12px rgba(0,0,0,.7);z-index:5}
+.icon-link:hover::after,.icon-link:focus-visible::after{opacity:1;transform:translate(-50%,0)}
+@media(max-width:980px){ .foot-grid{grid-template-columns:1fr 1fr} }
+@media(max-width:620px){ .foot-grid{grid-template-columns:1fr} .icon-link{width:46px;height:46px} }
+
+.work-media.type-card{display:grid;place-items:center;text-align:center;text-decoration:none;background:radial-gradient(120% 150% at 20% 0%,#8b3fd1 0%,#55108f 48%,#160a26 100%);padding:36px}
+.work-media.type-card::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:54px 54px}
+.type-card .type-name{position:relative;z-index:1;font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;font-size:clamp(2.2rem,5vw,3.6rem);letter-spacing:-.03em;color:#fff;line-height:1.05}
+.type-card .type-sub{position:relative;z-index:1;display:block;margin-top:14px;color:#e9d6ff;font-weight:800;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase}
+@media(min-width:921px){ .work-card.wide{grid-column:span 2} .work-card.wide .work-media{aspect-ratio:21/8} }
+
+html,body{overflow-x:clip}
+
+/* ===== Reference-informed clarity layer ===== */
+.tools-strip{background:#07030d;color:#fff;border-top:1px solid rgba(139,63,209,.35);padding:26px 0 30px}
+.tools-label{font-size:.74rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#c9a8ec;text-align:center;margin-bottom:16px}
+.tools-row{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px}
+.tools-row span{border:1px solid rgba(217,191,255,.28);background:rgba(102,16,166,.14);border-radius:999px;padding:9px 17px;font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:600;font-size:.95rem;color:#f2eaff}
+.featured-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.feat-card{display:block;text-decoration:none;border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--bg);box-shadow:var(--shadow-sm);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.feat-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-md);border-color:#d9c8f2}
+.feat-card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.feat-body{padding:20px 22px 24px}
+.feat-body h3{font-size:1.3rem;letter-spacing:-.015em;margin:8px 0 6px}
+.feat-body p{color:var(--muted);font-size:.94rem}
+.feat-body .feat-link{display:inline-block;margin-top:14px;font-weight:800;color:var(--purple)}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:44px}
+.cta-row p{color:var(--muted);font-weight:700;margin-right:6px}
+.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.offer{border:1px solid var(--line);border-radius:26px;padding:36px 32px;background:var(--bg);box-shadow:var(--shadow-sm);display:flex;flex-direction:column}
+.offer.feature{background:linear-gradient(160deg,#1a0b30,#000 72%);color:#fff;border-color:#34234f;box-shadow:var(--shadow-md)}
+.offer .o-num{font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-weight:700;letter-spacing:.18em;font-size:.8rem;color:var(--purple)}
+.offer.feature .o-num{color:var(--purple-soft)}
+.offer h3{font-size:1.65rem;letter-spacing:-.02em;margin:14px 0 12px}
+.offer .o-for{color:var(--muted);font-size:.98rem;margin-bottom:20px}
+.offer.feature .o-for{color:#d8cfe6}
+.offer ul{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:10px}
+.offer li{display:flex;gap:11px;align-items:flex-start;font-size:.97rem}
+.offer li::before{content:"✓";color:var(--purple);font-weight:800;flex:none}
+.offer.feature li::before{color:var(--purple-soft)}
+.offer .btn{margin-top:auto;align-self:flex-start}
+.scope-note{margin-top:26px;background:var(--purple-tint);border:1px solid var(--purple-tint2);border-radius:18px;padding:20px 24px;font-size:1rem}
+.scope-note b{color:var(--purple-deep)}
+.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.stage{border-top:3px solid var(--purple);background:var(--bg);border-radius:0 0 22px 22px;padding:28px 26px;box-shadow:var(--shadow-sm)}
+.stage .s-tag{font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--purple)}
+.stage h3{font-size:1.28rem;margin:12px 0 10px;letter-spacing:-.015em}
+.stage p{color:var(--muted);font-size:.96rem}
+.fit-note{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.fit-note>div{border-radius:22px;padding:28px 30px}
+.fit-yes{background:var(--purple-tint);border:1px solid var(--purple-tint2)}
+.fit-no{background:var(--black);color:#fff}
+.fit-note h3{font-size:1.25rem;margin-bottom:10px}
+.fit-note p{color:var(--muted)}
+.fit-no p{color:#d8cfe6}
+.step .pillar-tag{display:inline-block;margin-top:18px;background:var(--purple-tint);border:1px solid var(--purple-tint2);color:var(--purple-deep);font-weight:800;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:5px 12px}
+.founder-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:center}
+.founder-card{border-radius:28px;overflow:hidden;background:#0d0716;border:1px solid #34234f;box-shadow:var(--shadow-md)}
+.founder-copy h2{font-size:clamp(2rem,4.4vw,3.1rem);letter-spacing:-.028em;margin:16px 0 18px}
+.founder-copy p{color:var(--muted);font-size:1.06rem;margin-bottom:16px}
+.founder-copy p strong{color:var(--ink)}
+.check-result .btn+.btn{margin-top:12px}
+.mobile-cta{display:none}
+@media(max-width:1020px){.featured-grid{grid-template-columns:repeat(2,1fr)}.stages{grid-template-columns:repeat(2,1fr)}.offers{grid-template-columns:1fr}.offer .btn{align-self:stretch}}
+@media(max-width:880px){.founder-grid{grid-template-columns:1fr;gap:34px}}
+@media(max-width:760px){
+  .mobile-cta{display:grid;grid-template-columns:1.25fr .75fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(0,0,0,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid rgba(139,63,209,.45);padding:12px 16px calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .mobile-cta .btn{padding:13px 10px;font-size:.94rem}
+  body{padding-bottom:calc(86px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  footer{padding-bottom:calc(40px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}
+@media(max-width:560px){.featured-grid{grid-template-columns:1fr}.stages{grid-template-columns:1fr}.fit-note{grid-template-columns:1fr}.cta-row .btn{flex:1 1 auto}}
+@media(max-width:760px){.nav{background:rgba(0,0,0,.97);backdrop-filter:none;-webkit-backdrop-filter:none}.mobile-cta{background:rgba(0,0,0,.97);backdrop-filter:none;-webkit-backdrop-filter:none}.eyebrow{backdrop-filter:none;-webkit-backdrop-filter:none}}
+
+/* ============================================================
+   Explicit contrast layer — one fixed scheme on every device.
+   The site is black / purple #6610A6 / white by design, so it
+   does not follow the phone's dark mode: every section, card
+   and input below carries its own background AND text colour,
+   and nothing relies on inherited colour. (Previously a later
+   layer reset --ink to near-black while dark mode set --bg
+   near-black too, so middle sections rendered dark on dark.)
+   ============================================================ */
+:root{color-scheme:light only;--bg:#ffffff;--ink:#0b0812;--muted:#4f4763;--line:#d9cde9;--card:#faf7fd;--purple-tint:#f1e8fa;--purple-tint2:#e3d2f5}
+html{background:#ffffff;color:#0b0812}
+body{background:#ffffff;color:#0b0812}
+main{background:#ffffff;color:#0b0812}
+section{background:#ffffff;color:#0b0812}
+section.alt{background:#faf7fd;color:#0b0812}
+.sec-head h2,.sec-head p,.more-head h2,.more-head p{color:#0b0812}
+.sec-head p,.more-head p{color:#4f4763}
+.kicker{color:#6610A6}
+.nav{background:#000000;color:#ffffff}
+.hero,.page-hero{background:#000000;color:#ffffff}
+.about-band{background:linear-gradient(180deg,#000000,#12071f);color:#ffffff}
+.about-band .kicker{color:#d9bfff}
+.strip{background:linear-gradient(90deg,#4a0b7a,#6610A6 55%,#4a0b7a);color:#ffffff}
+.tools-strip{background:#07030d;color:#ffffff}
+footer{background:#000000;color:#d8cfe6}
+/* light cards: white surface, near-black text, visible border */
+.pillar,.friction,.step,.tool-group,.stage,.offer,.feat-card,.work-card,.pf-card,.contact-card,.check-opt,.tool-btn{background:#ffffff;color:#0b0812;border-color:#d9cde9}
+.pillar h3,.friction h3,.step h3,.tool-group h3,.stage h3,.offer h3,.feat-body h3,.work-body h3,.pf-title,.contact-card h3{color:#0b0812}
+.pillar>p,.friction p,.step p,.stage p,.offer .o-for,.feat-body p,.work-type,.pf-focus,.contact-card>p,.founder-copy p,.concept-copy>p,.concept-copy li span,.cat .c-tag,.cat-body li,.more-list span,.link-list .l-sub,.faq p{color:#4f4763}
+.pillar .p-num,.friction .num,.offer .o-num,.stage .s-tag,.pf-cat,.cat .c-num,.cat .plus,.faq summary::after,.link-list .l-arrow,.work-visit,.feat-body .feat-link,.pf-open,.pillar .p-link{color:#6610A6}
+.step .step-num{color:#8b3fd1}
+.tool-chips span,.pillar-chip,.step .pillar-tag,.work-niche{background:#f1e8fa;color:#4a0b7a;border-color:#cbb8e6}
+.core-chip{background:#6610A6;color:#ffffff;border-color:#6610A6}
+.scope-note,.fit-yes,.concept-note{background:#f1e8fa;color:#0b0812;border-color:#cbb8e6}
+.scope-note b,.fit-yes h3,.concept-note b{color:#4a0b7a}
+.fit-yes p{color:#2e2740}
+.tabs{background:#f1e8fa;border-color:#cbb8e6}
+.tab{background:#ffffff;color:#0b0812}
+.tab:hover{color:#4a0b7a}
+.tab[aria-selected="true"]{background:#6610A6;color:#ffffff}
+.no-results{background:#ffffff;color:#4f4763;border-color:#b79ad9}
+.no-results h3{color:#0b0812}
+.faq summary{color:#0b0812}
+.faq p a{color:#6610A6}
+.link-list a{background:#ffffff;color:#0b0812}
+.link-list a:hover{background:#f1e8fa;color:#0b0812}
+.link-list .l-ic{background:#f1e8fa;color:#4a0b7a;border-color:#cbb8e6}
+.link-list .l-name{color:#0b0812}
+.concept-copy h3,.concept-copy li b{color:#0b0812}
+.concept-copy li i{background:#f1e8fa;color:#6610A6}
+.more-list b{color:#0b0812}
+.cat h3{color:#0b0812}
+.cat summary:hover{background:#f1e8fa}
+.cat-body li mark{background:#e3d2f5;color:#0b0812}
+.mock{background:#ffffff;color:#14101c}
+.mock-prod small{color:#6b5f80}
+.chip{background:#ffffff;color:#1c1429}
+/* dark cards: black surface, white text */
+.pillar.core,.offer.feature,.check-result{background:linear-gradient(160deg,#1a0b30,#000000 72%);color:#ffffff;border-color:#34234f}
+.pillar.core h3,.offer.feature h3,.check-result h3{color:#ffffff}
+.pillar.core>p,.offer.feature .o-for,.check-result p{color:#e6dcf5}
+.pillar.core li,.offer.feature li,.check-result li{color:#ffffff}
+.pillar.core .p-num,.offer.feature .o-num{color:#d9bfff}
+.pillar.core .p-link{color:#e3c8ff}
+.fit-no{background:#000000;color:#ffffff}
+.fit-no h3{color:#ffffff}
+.fit-no p{color:#e6dcf5}
+.founder-card,.about-card{background:#0d0716;color:#ffffff;border-color:#34234f}
+.founder-card h3,.about-card h3{color:#ffffff}
+.founder-card .role,.about-card .role{color:#d9bfff;font-weight:800}
+.about-card ul{color:#e6dcf5}
+.contact-card.feature{background:linear-gradient(155deg,#7d26c9,#43097a 75%);color:#ffffff;border-color:#43097a}
+.contact-card.feature h3{color:#ffffff}
+.contact-card.feature>p,.gmail-note{color:#f0e2ff}
+.cta{background:linear-gradient(150deg,#7d26c9,#43097a 78%);color:#ffffff}
+.cta h2{color:#ffffff}
+.cta p,.cta small{color:#f0e2ff}
+/* buttons */
+.btn-purple{background:#6610A6;color:#ffffff}
+.btn-dark{background:#0b0812;color:#ffffff}
+.btn-white{background:#ffffff;color:#4a0b7a}
+.btn-ghost{background:transparent;color:#ffffff;border-color:#d9bfff}
+.btn-outline{background:#ffffff;color:#6610A6;border-color:#6610A6}
+.btn-outline:hover{background:#f1e8fa;color:#4a0b7a;border-color:#4a0b7a}
+.check-opt:hover{border-color:#6610A6;color:#0b0812}
+.check-opt[aria-pressed="true"]{background:#6610A6;color:#ffffff;border-color:#6610A6}
+.tool-btn:hover{background:#f1e8fa;color:#0b0812;border-color:#6610A6}
+.mobile-cta{background:#000000;color:#ffffff}
+.mobile-cta .btn-ghost{background:#000000;color:#ffffff;border-color:#d9bfff}
+/* services search: unmistakable white field on every device */
+.search-box{background:#ffffff;color:#0b0812;border:2px solid #6610A6}
+.search-box:focus-within{border-color:#4a0b7a;box-shadow:0 0 0 4px rgba(102,16,166,.22)}
+.search-box svg{color:#6610A6}
+.search-box input{background:#ffffff;color:#0b0812;caret-color:#6610A6}
+.search-box input::placeholder{color:#554d63;opacity:1}
+.search-clear{background:#f1e8fa;color:#4a0b7a;border:1px solid #cbb8e6}
+.search-status{color:#4f4763}
+.search-status strong{color:#0b0812}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="wordmark" href="#/home" aria-label="Omowilly home">
+      <img class="mark" src="assets/omowilly-logo.png" alt="" width="500" height="500">
+      <span>Omowilly</span>
+    </a>
+    <nav class="nav-links" aria-label="Site pages">
+      <a href="#/home" data-nav="home">Home</a>
+      <a href="#/services" data-nav="services">Services</a>
+      <a href="#/concepts" data-nav="concepts">Portfolio</a>
+      <a href="#/about" data-nav="about">About</a>
+      <a href="#/contact" data-nav="contact">Contact</a>
+    </nav>
+    <a class="btn btn-purple" href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener">Book a free session</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================= HOME ================= -->
+<div class="page" data-page="home">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span> Omowilly · Brand &amp; business builder</span>
+        <h1>I help Shopify brands build the store, build the brand and <span class="accent">grow sales.</span></h1>
+        <p class="lede">I’m <strong>Omobowale Williams</strong>, founder of <strong>Omowilly</strong>. Shopify store design sits at the core, with the branding, marketing and business systems around it that turn a store into a brand people buy from again.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-purple" href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener">Book a free session</a>
+          <a class="btn btn-ghost" href="#/concepts">View portfolio</a>
+        </div>
+        <p class="hero-note"><span aria-hidden="true">◎</span><span><strong>Prefer to start by email?</strong> Tap <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Store%20review%20request%20for%20Omowilly&amp;body=Hi%20Omobowale%2C%0A%0AHere%20is%20my%20store%20link%3A%20%0AWhat%20I%20sell%3A%20%0AWhat%20feels%20stuck%3A%20%0A" target="_blank" rel="noopener">Email me your store link</a>. Gmail opens with my address already filled in, and I’ll review a few pages and share practical ideas you can act on.</span></p>
+      </div>
+
+      <div class="hero-visual">
+        <span class="chip chip-a"><i></i>Brand identity</span>
+        <span class="chip chip-b"><i></i>Shopify store design</span>
+        <span class="chip chip-c"><i></i>Marketing that brings buyers back</span>
+        <div class="mock">
+          <div class="mock-bar"><i></i><i></i><i></i><span class="mock-url">yourstore.myshopify.com</span></div>
+          <div class="mock-head">
+            <span class="mock-logo">Your Store</span>
+            <span class="mock-menu"><span>Shop</span><span>Collections</span><span>About</span><span>Cart · 2</span></span>
+          </div>
+          <div class="mock-hero">
+            <div>
+              <h3>Shop the new season edit</h3>
+              <p>One clear promise, one clear next step. No hunting, no guessing.</p>
+              <a class="mock-cta" href="#/concepts">See my portfolio →</a>
+            </div>
+            <div class="mock-img" style="background:linear-gradient(140deg,#6610A6,#2a0a47)">Featured<br>collection</div>
+          </div>
+          <div class="mock-products">
+            <div class="mock-prod"><div class="mock-thumb" style="background:#f1e8fa">01</div><b>Signature product</b><small>★★★★★ Loved by customers</small><span>$48.00</span></div>
+            <div class="mock-prod"><div class="mock-thumb" style="background:#e9f4ee;color:#1d5c3a">02</div><b>Everyday essential</b><small>Free shipping over $75</small><span>$64.00</span></div>
+            <div class="mock-prod"><div class="mock-thumb" style="background:#fdf0e4;color:#8a5a1c">03</div><b>New arrival</b><small>Easy 30 day returns</small><span>$92.00</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="tools-strip">
+    <div class="wrap">
+      <p class="tools-label">Tools I work with</p>
+      <div class="tools-row">
+        <span>Shopify</span><span>WordPress</span><span>WooCommerce</span><span>Klaviyo</span><span>Meta Ads</span><span>TikTok</span><span>Pinterest</span><span>Figma</span><span>Canva</span><span>Google Analytics</span>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Featured work</span>
+        <h2>Recent stores and brands</h2>
+        <p>A first look at the work. The Portfolio page has all twelve featured projects, most of them live stores you can open and browse as their customers do.</p>
+      </div>
+      <div class="featured-grid">
+        <a class="feat-card" href="#/concepts"><img loading="lazy" decoding="async" src="assets/portfolio/outl4ndish.webp" alt="OUTL4NDISH crystal pendant necklace and earrings" width="1100" height="688"><span class="feat-body" style="display:block"><span class="work-niche">Jewellery</span><h3>OUTL4NDISH</h3><p>Store development, product pages, branding and marketing setup.</p><span class="feat-link">See it in the portfolio →</span></span></a>
+        <a class="feat-card" href="#/concepts"><img loading="lazy" decoding="async" src="assets/portfolio/mindkin.webp" alt="Mindkin and Co graphic apparel worn on grass" width="1100" height="688"><span class="feat-body" style="display:block"><span class="work-niche">Graphic apparel</span><h3>Mindkin &amp; Co.</h3><p>Custom Shopify ecommerce website.</p><span class="feat-link">See it in the portfolio →</span></span></a>
+        <a class="feat-card" href="#/concepts"><img loading="lazy" decoding="async" src="assets/portfolio/petbelong.webp" alt="PetBelong tan tactical dog harness" width="1100" height="688"><span class="feat-body" style="display:block"><span class="work-niche">Pets</span><h3>PetBelong</h3><p>Shopify ecommerce website development.</p><span class="feat-link">See it in the portfolio →</span></span></a>
+        <a class="feat-card" href="#/concepts"><img loading="lazy" decoding="async" src="assets/portfolio/ivar.webp" alt="IVAR Clothing premium menswear winter collection" width="1100" height="688"><span class="feat-body" style="display:block"><span class="work-niche">Premium menswear</span><h3>IVAR Clothing</h3><p>Shopify portfolio project.</p><span class="feat-link">See it in the portfolio →</span></span></a>
+      </div>
+      <div class="cta-row">
+        <p>Want your store to sit comfortably next to these?</p>
+        <a class="btn btn-purple" href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener">Book a free session</a>
+        <a class="btn btn-outline" href="#/concepts">View all 12 projects</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="pillars" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Main services</span>
+        <h2>Four ways I help, one connected system</h2>
+        <p>A store rarely fails for one reason. Design, brand, marketing and business decisions all pull on each other, so I work across all four, with eCommerce development as the core. The full catalogue of everything I can do is on the <a href="#/services" style="color:var(--purple);font-weight:800">Services page</a>.</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar core">
+          <span class="p-num">01 · CORE</span>
+          <h3>Build the Store</h3>
+          <p>Shopify and eCommerce development first: a store that looks intentional on phone and desktop and makes buying feel easy. Websites beyond the store too, from landing pages to full business sites.</p>
+          <ul>
+            <li>Shopify store design, redesign and setup</li>
+            <li>Product, collection and landing page design</li>
+            <li>Theme and Liquid customisation</li>
+            <li>Conversion rate, speed and mobile optimisation</li>
+            <li>WooCommerce, WordPress, Framer and Webflow</li>
+          </ul>
+          <div class="p-actions">
+            <a class="btn btn-purple" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Build%20the%20Store%20(eCommerce%20development)" target="_blank" rel="noopener">Ask about store builds</a>
+            <a class="p-link" href="#/services/cat-1">See store services →</a>
+          </div>
+        </article>
+
+        <article class="pillar">
+          <span class="p-num">02</span>
+          <h3>Build the Brand</h3>
+          <p>The identity and visual language that make customers recognise you, trust you, and remember you after the first visit, across your store, socials and packaging.</p>
+          <ul>
+            <li>Brand identity, strategy and positioning</li>
+            <li>Logo design and brand guidelines</li>
+            <li>Colour palette and typography selection</li>
+            <li>Social media and advertising graphics</li>
+            <li>Packaging design concepts and mockups</li>
+          </ul>
+          <div class="p-actions">
+            <a class="btn btn-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Build%20the%20Brand%20(branding%20and%20design)" target="_blank" rel="noopener">Ask about branding</a>
+            <a class="p-link" href="#/services/cat-6">See branding services →</a>
+          </div>
+        </article>
+
+        <article class="pillar">
+          <span class="p-num">03</span>
+          <h3>Grow Sales</h3>
+          <p>Traffic and retention working together: paid ads and search to bring the right people in, email and content to bring them back, and TikTok Shop to sell where attention already is.</p>
+          <ul>
+            <li>Meta, TikTok and Pinterest advertising</li>
+            <li>Klaviyo email flows and campaigns</li>
+            <li>Shopify SEO and Google Analytics 4</li>
+            <li>TikTok Shop setup and growth</li>
+            <li>Copywriting and content strategy</li>
+          </ul>
+          <div class="p-actions">
+            <a class="btn btn-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Grow%20Sales%20(marketing%2C%20email%20and%20SEO)" target="_blank" rel="noopener">Ask about growth</a>
+            <a class="p-link" href="#/services/cat-4">See marketing services →</a>
+          </div>
+        </article>
+
+        <article class="pillar">
+          <span class="p-num">04</span>
+          <h3>Build the Business</h3>
+          <p>The thinking behind the store: audits, strategy, product research and roadmaps, plus coaching and lead generation for founders and freelancers building something that lasts.</p>
+          <ul>
+            <li>eCommerce consulting and store auditing</li>
+            <li>Product, competitor and market research</li>
+            <li>Business coaching and mentorship</li>
+            <li>B2B lead generation and cold outreach</li>
+            <li>Store management and growth roadmaps</li>
+          </ul>
+          <div class="p-actions">
+            <a class="btn btn-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Build%20the%20Business%20(consulting%20and%20coaching)" target="_blank" rel="noopener">Ask about consulting</a>
+            <a class="p-link" href="#/services/cat-2">See consulting services →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">The real problem</span>
+        <h2>Many stores do not only need more traffic</h2>
+        <p>They need clearer structure, stronger product presentation, a brand people trust and a smoother path to checkout. Sending more visitors into a store that confuses them just makes the leak bigger. Fix the store first, then the traffic you already have starts working harder.</p>
+      </div>
+      <div class="friction-grid">
+        <article class="friction">
+          <span class="num">01</span>
+          <h3>Shoppers cannot find their way</h3>
+          <p>Crowded menus, collections with unclear names, and too many choices on the homepage send people back to Google instead of deeper into your store.</p>
+        </article>
+        <article class="friction">
+          <span class="num">02</span>
+          <h3>Products do not sell themselves</h3>
+          <p>Thin descriptions, inconsistent photos, and missing size, shipping or returns details leave the questions that matter unanswered at the moment of decision.</p>
+        </article>
+        <article class="friction">
+          <span class="num">03</span>
+          <h3>The brand feels unfinished</h3>
+          <p>Mismatched colours, fonts and imagery quietly lower confidence. Shoppers may like the product and still hesitate to hand over their card.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Free store self-check</span>
+        <h2>Which of these sounds like your store?</h2>
+        <p>Tap everything that feels familiar. You will get a short read on where to start, and you can send me the result for a free store review: I will look through a few pages and share practical ideas, with no obligation afterwards.</p>
+      </div>
+      <div class="check-grid">
+        <div class="check-options" id="checkOptions">
+          <button type="button" class="check-opt" aria-pressed="false" data-fix="Restructure the menu and collections so shoppers reach a product in two taps.">Visitors browse but rarely buy</button>
+          <button type="button" class="check-opt" aria-pressed="false" data-fix="Rewrite product pages around benefits, fit, shipping and returns, in that order.">Product pages feel thin</button>
+          <button type="button" class="check-opt" aria-pressed="false" data-fix="Unify colours, fonts and imagery across the store so it reads as one confident brand.">The store looks inconsistent</button>
+          <button type="button" class="check-opt" aria-pressed="false" data-fix="Simplify the mobile layout and make the buy button impossible to miss or mistap.">Most traffic is mobile, sales are not</button>
+          <button type="button" class="check-opt" aria-pressed="false" data-fix="Add reviews, guarantees and policy reassurance beside the buy button, where doubt peaks.">People add to cart, then vanish</button>
+          <button type="button" class="check-opt" aria-pressed="false" data-fix="Set up email capture and a welcome flow so first time visitors are not lost forever.">No way to bring visitors back</button>
+          <button type="button" class="check-opt" aria-pressed="false" data-fix="Reorganise the catalogue with clear collection names, filters and bestseller pathways.">Too many products, no clear path</button>
+          <button type="button" class="check-opt" aria-pressed="false" data-fix="Give the homepage one promise and one next step, aimed at your best customer.">Homepage tries to say everything</button>
+        </div>
+        <aside class="check-result" aria-live="polite">
+          <h3 id="checkTitle">Your starting point</h3>
+          <p id="checkText">Nothing selected yet. Choose one or two things above and this panel will point to the highest value fixes first.</p>
+          <ul id="checkList"></ul>
+          <a class="btn btn-purple" id="checkCta" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Store%20review%20request%20for%20Omowilly&amp;body=Hi%20Omobowale%2C%0A%0AHere%20is%20my%20store%20link%3A%20%0AWhat%20I%20sell%3A%20%0AWhat%20feels%20stuck%3A%20%0A" target="_blank" rel="noopener">Email me your store link →</a>
+          <a class="btn btn-ghost" href="https://wa.me/2348134624627" target="_blank" rel="noopener">Or message on WhatsApp</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Ways to work together</span>
+        <h2>Three clear ways in, depending on where you are</h2>
+        <p>No bloated packages and no guesswork about what is included. Start with the one that matches your situation; we can widen the scope later if the business calls for it.</p>
+      </div>
+      <div class="offers">
+        <article class="offer">
+          <span class="o-num">01 · BUILD</span>
+          <h3>Store Build or Redesign</h3>
+          <p class="o-for">For founders launching a first store, or owners whose current store no longer matches the quality of what they sell.</p>
+          <ul>
+            <li>Shopify store design, setup or redesign</li>
+            <li>Store structure, menus and collections</li>
+            <li>Product and collection page design</li>
+            <li>Landing pages for offers and campaigns</li>
+            <li>Conversion, speed and mobile improvements</li>
+          </ul>
+          <a class="btn btn-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Store%20Build%20or%20Redesign" target="_blank" rel="noopener">Ask about a store build</a>
+        </article>
+        <article class="offer feature">
+          <span class="o-num">02 · GROW</span>
+          <h3>Brand and Growth</h3>
+          <p class="o-for">For live stores that need to look like a real brand and bring buyers back, not just attract first clicks.</p>
+          <ul>
+            <li>Brand identity, strategy and positioning</li>
+            <li>Klaviyo email flows and campaigns</li>
+            <li>Meta, TikTok and Pinterest advertising</li>
+            <li>Shopify SEO and analytics setup</li>
+            <li>TikTok Shop and content that supports sales</li>
+          </ul>
+          <a class="btn btn-purple" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Brand%20and%20Growth" target="_blank" rel="noopener">Ask about brand and growth</a>
+        </article>
+        <article class="offer">
+          <span class="o-num">03 · LEARN</span>
+          <h3>Coaching and Mentorship</h3>
+          <p class="o-for">For founders, freelancers and creators who want a second pair of eyes and a clear order of operations.</p>
+          <ul>
+            <li>One-to-one eCommerce coaching</li>
+            <li>Shopify training, at your pace</li>
+            <li>Product research and validation</li>
+            <li>Business model and launch planning</li>
+            <li>Freelancing mentorship and client acquisition</li>
+          </ul>
+          <a class="btn btn-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Coaching%20and%20Mentorship" target="_blank" rel="noopener">Ask about coaching</a>
+        </article>
+      </div>
+      <p class="scope-note"><b>About pricing, plainly:</b> there are no fixed prices on this page because every store is different. Scope and price are confirmed after a free session and store review, in writing, before any work starts. You will never be surprised by a bill for something we did not agree.</p>
+      <div class="cta-row">
+        <p>Not sure which of the three fits?</p>
+        <a class="btn btn-purple" href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener">Book a free session</a>
+        <a class="btn btn-outline" href="#/services">Browse all 175 services</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Who this is for</span>
+        <h2>Wherever the business is, there is a sensible next step</h2>
+        <p>Most people who reach out are in one of these four places. Find yours, and the starting point usually becomes obvious.</p>
+      </div>
+      <div class="stages">
+        <article class="stage"><span class="s-tag">Stage one</span><h3>Launching a first store</h3><p>You have products, or a product idea, and want the store, brand and basics set up properly from day one instead of fixing them later.</p></article>
+        <article class="stage"><span class="s-tag">Stage two</span><h3>Traffic, but weak sales</h3><p>People visit, browse and leave. The store needs clearer structure, stronger product pages and fewer reasons to hesitate.</p></article>
+        <article class="stage"><span class="s-tag">Stage three</span><h3>Growing, and feeling it</h3><p>Sales are coming in and the business needs structure and systems: email, content, ads and operations that do not depend on you doing everything.</p></article>
+        <article class="stage"><span class="s-tag">Stage four</span><h3>Freelancer or creator</h3><p>You want mentoring on Shopify, eCommerce or getting clients, from someone who does this work every week.</p></article>
+      </div>
+      <div class="fit-note">
+        <div class="fit-yes"><h3>A good fit if…</h3><p>You are ready to implement, test and improve in the open. The work compounds when decisions get made and feedback gets acted on.</p></div>
+        <div class="fit-no"><h3>Honestly, not a fit if…</h3><p>You want a shortcut or a guaranteed-results promise. I will not sell you one, and I would be careful with anyone who does.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Process</span>
+        <h2>Audit. Build. Improve. Grow.</h2>
+        <p>Four steps, tied to the four pillars. You always know what is being worked on, why, and what comes next.</p>
+      </div>
+      <div class="steps">
+        <article class="step"><span class="step-num">01</span><h3>Audit</h3><p>I review your store, brand and numbers as a shopper would, and we agree what is helping and what is quietly costing you sales.</p><span class="pillar-tag">Build the Business</span></article>
+        <article class="step"><span class="step-num">02</span><h3>Build</h3><p>The store and brand get designed and built properly, with previews before anything goes live and nothing changed without your approval.</p><span class="pillar-tag">Build the Store · Build the Brand</span></article>
+        <article class="step"><span class="step-num">03</span><h3>Improve</h3><p>Product pages, structure and messaging are refined against how real shoppers actually behave, not opinions.</p><span class="pillar-tag">Build the Store</span></article>
+        <article class="step"><span class="step-num">04</span><h3>Grow</h3><p>Email, ads, search and social commerce bring the right people in and bring buyers back, month after month.</p><span class="pillar-tag">Grow Sales</span></article>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="alt">
+    <div class="wrap founder-grid">
+      <div class="founder-card">
+        <div class="about-portrait">
+          <img loading="lazy" decoding="async" src="assets/omobowale-portrait.webp" alt="Portrait of Omobowale Williams, founder of Omowilly" width="900" height="873">
+        </div>
+        <div class="about-card-body">
+          <h3 style="color:#fff">Omobowale Williams</h3>
+          <p class="role">Founder, Omowilly</p>
+        </div>
+      </div>
+      <div class="founder-copy">
+        <span class="kicker">Work with the founder</span>
+        <h2>You deal with me directly, not a handoff</h2>
+        <p>I’m <strong>Omobowale Williams</strong>, founder of <strong>Omowilly</strong> and a brand and business builder for eCommerce founders. When you book a session, email or message on WhatsApp, you are talking to the person who will actually think through your store.</p>
+        <p>That matters because context is where good decisions come from: why your products are priced the way they are, who your best customer is, what you have already tried. None of that gets lost between a salesperson, an account manager and a designer you never meet.</p>
+        <p>Omowilly is built on a simple belief: a store is never only a website. It is the brand people remember, the system that sells while you sleep, and the business decisions underneath both.</p>
+        <div class="cta-row" style="margin-top:30px">
+          <a class="btn btn-purple" href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener">Book a free session</a>
+          <a class="btn btn-outline" href="#/about">More about me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Straight answers</span>
+        <h2>Questions people ask before we start</h2>
+        <p>No fine print and no hype. If your question is not here, ask me directly and you will get the same kind of answer.</p>
+      </div>
+      <details class="faq"><summary>Do you guarantee sales?</summary><p>No, and I would be wary of anyone who does. Sales depend on your product, pricing, traffic and market, none of which a designer controls. What I can do is give you better structure, stronger presentation and clearer decisions, so the traffic you earn has the best possible chance of becoming revenue.</p></details>
+      <details class="faq"><summary>Do I need an existing store?</summary><p>No. Launching from scratch and redesigning a live store are both covered. If you are starting out, we will talk through products, positioning and setup before anything is built, so the store launches with a reason to exist.</p></details>
+      <details class="faq"><summary>Which platforms do you work on?</summary><p>Shopify is the core specialism. I also build and improve WordPress and WooCommerce stores, set up TikTok Shop, and design business websites on Elementor, Framer and Webflow when that is the right tool.</p></details>
+      <details class="faq"><summary>How do we start?</summary><p><a href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener">Book a free session</a> or tap <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Store%20review%20request%20for%20Omowilly" target="_blank" rel="noopener">Email me</a> with your store link. Either way, I review a few pages first and share practical ideas, so you can judge the thinking before committing to anything.</p></details>
+      <details class="faq"><summary>How is pricing set?</summary><p>After the scope is clear. Every store is different, so price is confirmed in writing once we agree what is actually being done, and always before work starts. No surprise bills, no paying for work you did not ask for.</p></details>
+      <details class="faq"><summary>How do we communicate?</summary><p>Email for project detail, WhatsApp and Telegram for quick messages, and calls when talking it through live is faster. You will always know what is being worked on and what I need from you.</p></details>
+    </div>
+  </section>
+
+  <section style="padding-bottom:84px">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Want a second pair of eyes on your store?</h2>
+        <p>Send your Shopify store link and I will review a few pages and share practical ideas for making it clearer, stronger and easier to buy from. No pressure, and no obligation to hire me afterwards.</p>
+        <div class="cta-actions">
+          <a class="btn btn-white" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Store%20review%20request%20for%20Omowilly&amp;body=Hi%20Omobowale%2C%0A%0AHere%20is%20my%20store%20link%3A%20%0AWhat%20I%20sell%3A%20%0AWhat%20feels%20stuck%3A%20%0A" target="_blank" rel="noopener">Request your store review →</a>
+          <a class="btn btn-ghost" href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener">Book a free session</a>
+          <a class="btn btn-ghost" href="https://wa.me/2348134624627" target="_blank" rel="noopener">Message on WhatsApp</a>
+        </div>
+        <small>The email button opens Gmail with my address already in the To box.</small>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= SERVICES ================= -->
+<div class="page" data-page="services" hidden>
+  <div class="page-hero">
+    <div class="wrap page-hero-in">
+      <span class="eyebrow"><span class="dot"></span> Services</span>
+      <h1>Everything I can do, <span class="accent">organised so you can find it.</span></h1>
+      <p class="lede">Start with the four pillars if you know the outcome you want. Or search the full catalogue below: 11 categories covering the store, the brand, the marketing and the business behind it.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">The four pillars</span>
+        <h2>Main services first</h2>
+        <p>Most projects start in one of these four places. Tap a pillar to jump to its services in the catalogue, or email me about the outcome you have in mind.</p>
+      </div>
+      <div class="pillars">
+        <article class="pillar core">
+          <span class="p-num">01 · CORE</span>
+          <h3>Build the Store</h3>
+          <p>eCommerce development and website design: Shopify at the centre, with WooCommerce, WordPress, Framer and Webflow alongside.</p>
+          <ul>
+            <li>eCommerce Development (core category)</li>
+            <li>Website Design and Development</li>
+          </ul>
+          <div class="p-actions">
+            <a class="btn btn-purple" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Build%20the%20Store%20(eCommerce%20development)" target="_blank" rel="noopener">Ask about store builds</a>
+            <a class="p-link" href="#/services/cat-1">Jump to services ↓</a>
+          </div>
+        </article>
+        <article class="pillar">
+          <span class="p-num">02</span>
+          <h3>Build the Brand</h3>
+          <p>Identity, strategy and graphic design that make the business recognisable and credible everywhere it shows up.</p>
+          <ul>
+            <li>Branding and Graphic Design</li>
+          </ul>
+          <div class="p-actions">
+            <a class="btn btn-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Build%20the%20Brand%20(branding%20and%20design)" target="_blank" rel="noopener">Ask about branding</a>
+            <a class="p-link" href="#/services/cat-6">Jump to services ↓</a>
+          </div>
+        </article>
+        <article class="pillar">
+          <span class="p-num">03</span>
+          <h3>Grow Sales</h3>
+          <p>Paid ads, email, search, social commerce and content, working as one growth system rather than separate experiments.</p>
+          <ul>
+            <li>Digital Marketing and Advertising</li>
+            <li>Email Marketing and Automation</li>
+            <li>SEO and Website Optimization</li>
+            <li>TikTok Shop and Social Commerce</li>
+            <li>Content and Creative Services</li>
+          </ul>
+          <div class="p-actions">
+            <a class="btn btn-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Grow%20Sales%20(marketing%2C%20email%20and%20SEO)" target="_blank" rel="noopener">Ask about growth</a>
+            <a class="p-link" href="#/services/cat-4">Jump to services ↓</a>
+          </div>
+        </article>
+        <article class="pillar">
+          <span class="p-num">04</span>
+          <h3>Build the Business</h3>
+          <p>Consulting, coaching and client acquisition for founders who want the business itself to get stronger, not just the storefront.</p>
+          <ul>
+            <li>eCommerce Management and Consulting</li>
+            <li>Business Coaching and Mentorship</li>
+            <li>Lead Generation and Client Acquisition</li>
+          </ul>
+          <div class="p-actions">
+            <a class="btn btn-dark" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Build%20the%20Business%20(consulting%20and%20coaching)" target="_blank" rel="noopener">Ask about consulting</a>
+            <a class="p-link" href="#/services/cat-2">Jump to services ↓</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="catalogue">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Full catalogue</span>
+        <h2>All 11 service categories</h2>
+        <p>Search for a specific service, or open a category to see everything inside it. Every category has its own email button, so your message arrives with the right subject already filled in.</p>
+      </div>
+
+      <div class="search-bar">
+        <label class="search-box">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          <input type="search" id="serviceSearch" placeholder="Search services, e.g. Klaviyo, logo, TikTok Shop…" aria-label="Search services" autocomplete="off">
+          <button type="button" class="search-clear" id="searchClear" hidden>Clear</button>
+        </label>
+        <div class="search-tools">
+          <button type="button" class="tool-btn" id="expandAll">Expand all</button>
+          <button type="button" class="tool-btn" id="collapseAll">Collapse all</button>
+        </div>
+      </div>
+      <p class="search-status" id="searchStatus" aria-live="polite"></p>
+
+      <div id="catalogueList">
+      <details class="cat" id="cat-1" open>
+        <summary><span class="c-num">01</span><span><h3>eCommerce Development</h3><span class="c-meta"><span class="pillar-chip">Build the Store</span><span class="pillar-chip core-chip">Core category</span><span class="c-tag">Shopify first: design, setup, customisation and conversion work for stores that need to sell, plus WooCommerce and WordPress. · 21 services</span></span></span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="cat-body">
+          <ul>
+          <li>Shopify Store Design and Development</li>
+          <li>Shopify Store Redesign</li>
+          <li>Shopify Theme Customization</li>
+          <li>Shopify Liquid Customization</li>
+          <li>Shopify Store Setup</li>
+          <li>Shopify Dropshipping Store Setup</li>
+          <li>Shopify One Product Store Design</li>
+          <li>Shopify Multi Product Store Design</li>
+          <li>Shopify Landing Page Design</li>
+          <li>Shopify Product Page Design</li>
+          <li>Shopify Collection Page Design</li>
+          <li>Shopify Conversion Rate Optimization</li>
+          <li>WooCommerce Store Development</li>
+          <li>WordPress Website Development</li>
+          <li>Elementor Website Design</li>
+          <li>eCommerce Website Optimization</li>
+          <li>Payment Gateway Integration</li>
+          <li>Third Party App Integration</li>
+          <li>Website Speed Optimization</li>
+          <li>Mobile Responsive Website Design</li>
+          <li>Website Migration</li>
+          </ul>
+          <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20eCommerce%20Development" target="_blank" rel="noopener">Ask about eCommerce Development →</a>
+        </div>
+      </details>
+      <details class="cat" id="cat-2">
+        <summary><span class="c-num">02</span><span><h3>eCommerce Management and Consulting</h3><span class="c-meta"><span class="pillar-chip">Build the Business</span><span class="c-tag">Audits, strategy, research and roadmaps for founders who want the business behind the store to get stronger. · 19 services</span></span></span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="cat-body">
+          <ul>
+          <li>eCommerce Business Consulting</li>
+          <li>Shopify Store Auditing</li>
+          <li>eCommerce Business Strategy</li>
+          <li>Dropshipping Business Setup</li>
+          <li>Product Research</li>
+          <li>Winning Product Research</li>
+          <li>Competitor Analysis</li>
+          <li>Market Research</li>
+          <li>Product Sourcing</li>
+          <li>Supplier Research</li>
+          <li>CJ Dropshipping Integration</li>
+          <li>Print on Demand Business Setup</li>
+          <li>Printify Integration</li>
+          <li>Printful Integration</li>
+          <li>Product Listing Optimization</li>
+          <li>eCommerce Business Roadmaps</li>
+          <li>Store Management</li>
+          <li>Order Fulfillment Strategy</li>
+          <li>eCommerce Growth Consulting</li>
+          </ul>
+          <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20eCommerce%20Management%20and%20Consulting" target="_blank" rel="noopener">Ask about eCommerce Management and Consulting →</a>
+        </div>
+      </details>
+      <details class="cat" id="cat-3">
+        <summary><span class="c-num">03</span><span><h3>Website Design and Development</h3><span class="c-meta"><span class="pillar-chip">Build the Store</span><span class="c-tag">Business, portfolio and personal brand websites, landing pages and redesigns across WordPress, Elementor, Framer and Webflow. · 17 services</span></span></span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="cat-body">
+          <ul>
+          <li>Business Website Design</li>
+          <li>Corporate Website Development</li>
+          <li>Landing Page Design</li>
+          <li>Sales Page Design</li>
+          <li>Portfolio Website Design</li>
+          <li>Personal Brand Website Design</li>
+          <li>WordPress Development</li>
+          <li>Elementor Design</li>
+          <li>Framer Website Design</li>
+          <li>Webflow Website Design</li>
+          <li>Website Redesign</li>
+          <li>Website Cloning and Recreation</li>
+          <li>Website Maintenance</li>
+          <li>Website Troubleshooting</li>
+          <li>Website Customization</li>
+          <li>Website Responsiveness Optimization</li>
+          <li>UI/UX Design</li>
+          </ul>
+          <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Website%20Design%20and%20Development" target="_blank" rel="noopener">Ask about Website Design and Development →</a>
+        </div>
+      </details>
+      <details class="cat" id="cat-4">
+        <summary><span class="c-num">04</span><span><h3>Digital Marketing and Advertising</h3><span class="c-meta"><span class="pillar-chip">Grow Sales</span><span class="c-tag">Paid advertising and marketing strategy across Meta, TikTok and Pinterest, planned around customer acquisition. · 16 services</span></span></span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="cat-body">
+          <ul>
+          <li>Facebook Ads Management</li>
+          <li>Instagram Ads Management</li>
+          <li>Meta Ads Campaign Setup</li>
+          <li>Meta Ads Optimization</li>
+          <li>TikTok Ads Management</li>
+          <li>TikTok Shop Marketing</li>
+          <li>Pinterest Marketing</li>
+          <li>Pinterest SEO</li>
+          <li>eCommerce Marketing Strategy</li>
+          <li>Paid Advertising Strategy</li>
+          <li>Organic Marketing Strategy</li>
+          <li>Social Media Marketing</li>
+          <li>Customer Acquisition Strategy</li>
+          <li>Retargeting Campaigns</li>
+          <li>Marketing Funnel Development</li>
+          <li>Campaign Performance Analysis</li>
+          </ul>
+          <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Digital%20Marketing%20and%20Advertising" target="_blank" rel="noopener">Ask about Digital Marketing and Advertising →</a>
+        </div>
+      </details>
+      <details class="cat" id="cat-5">
+        <summary><span class="c-num">05</span><span><h3>Email Marketing and Automation</h3><span class="c-meta"><span class="pillar-chip">Grow Sales</span><span class="c-tag">Email systems that recover carts and bring buyers back, set up in Klaviyo, Mailchimp, Brevo or Beehiiv. · 17 services</span></span></span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="cat-body">
+          <ul>
+          <li>Email Marketing Strategy</li>
+          <li>Klaviyo Setup</li>
+          <li>Klaviyo Email Automation</li>
+          <li>Mailchimp Setup</li>
+          <li>Brevo Setup</li>
+          <li>Beehiiv Setup</li>
+          <li>Welcome Email Flows</li>
+          <li>Abandoned Cart Automation</li>
+          <li>Browse Abandonment Flows</li>
+          <li>Post Purchase Email Flows</li>
+          <li>Customer Win Back Campaigns</li>
+          <li>Promotional Email Campaigns</li>
+          <li>Newsletter Design</li>
+          <li>Email Template Design</li>
+          <li>Email List Segmentation</li>
+          <li>Email Marketing Optimization</li>
+          <li>eCommerce Customer Retention</li>
+          </ul>
+          <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Email%20Marketing%20and%20Automation" target="_blank" rel="noopener">Ask about Email Marketing and Automation →</a>
+        </div>
+      </details>
+      <details class="cat" id="cat-6">
+        <summary><span class="c-num">06</span><span><h3>Branding and Graphic Design</h3><span class="c-meta"><span class="pillar-chip">Build the Brand</span><span class="c-tag">Identity, logo, strategy and graphic design that make the business recognisable everywhere it shows up. · 17 services</span></span></span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="cat-body">
+          <ul>
+          <li>Brand Identity Development</li>
+          <li>Logo Design</li>
+          <li>Brand Strategy</li>
+          <li>Brand Positioning</li>
+          <li>Brand Guidelines</li>
+          <li>Visual Identity Design</li>
+          <li>Typography Selection</li>
+          <li>Color Palette Development</li>
+          <li>Business Card Design</li>
+          <li>Social Media Graphics</li>
+          <li>Social Media Post Design</li>
+          <li>Promotional Banner Design</li>
+          <li>Advertising Creative Design</li>
+          <li>Product Graphics</li>
+          <li>Marketing Materials</li>
+          <li>Brand Mockups</li>
+          <li>Packaging Design Concepts</li>
+          </ul>
+          <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Branding%20and%20Graphic%20Design" target="_blank" rel="noopener">Ask about Branding and Graphic Design →</a>
+        </div>
+      </details>
+      <details class="cat" id="cat-7">
+        <summary><span class="c-num">07</span><span><h3>SEO and Website Optimization</h3><span class="c-meta"><span class="pillar-chip">Grow Sales</span><span class="c-tag">Search visibility and measurement: Shopify and WordPress SEO, audits, keyword research and GA4. · 15 services</span></span></span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="cat-body">
+          <ul>
+          <li>Search Engine Optimization</li>
+          <li>Shopify SEO</li>
+          <li>WordPress SEO</li>
+          <li>On Page SEO</li>
+          <li>Technical SEO</li>
+          <li>Keyword Research</li>
+          <li>Competitor SEO Analysis</li>
+          <li>Product Page SEO</li>
+          <li>Collection Page SEO</li>
+          <li>Local SEO</li>
+          <li>Website SEO Audits</li>
+          <li>Meta Title and Description Optimization</li>
+          <li>Website Content Optimization</li>
+          <li>Google Analytics 4 Setup</li>
+          <li>SEO Performance Monitoring</li>
+          </ul>
+          <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20SEO%20and%20Website%20Optimization" target="_blank" rel="noopener">Ask about SEO and Website Optimization →</a>
+        </div>
+      </details>
+      <details class="cat" id="cat-8">
+        <summary><span class="c-num">08</span><span><h3>TikTok Shop and Social Commerce</h3><span class="c-meta"><span class="pillar-chip">Grow Sales</span><span class="c-tag">Sell where attention already is: TikTok Shop setup, listings, UGC, affiliates and growth strategy. · 12 services</span></span></span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="cat-body">
+          <ul>
+          <li>TikTok Shop Setup</li>
+          <li>TikTok Shop Product Listing</li>
+          <li>TikTok Shop Optimization</li>
+          <li>TikTok Shop Marketing</li>
+          <li>TikTok Shop Growth Strategy</li>
+          <li>Product Video Strategy</li>
+          <li>UGC Marketing Strategy</li>
+          <li>Influencer Outreach</li>
+          <li>Affiliate Marketing Strategy</li>
+          <li>TikTok Shop Product Research</li>
+          <li>TikTok Shop Store Management</li>
+          <li>Organic TikTok Marketing</li>
+          </ul>
+          <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20TikTok%20Shop%20and%20Social%20Commerce" target="_blank" rel="noopener">Ask about TikTok Shop and Social Commerce →</a>
+        </div>
+      </details>
+      <details class="cat" id="cat-9">
+        <summary><span class="c-num">09</span><span><h3>Business Coaching and Mentorship</h3><span class="c-meta"><span class="pillar-chip">Build the Business</span><span class="c-tag">Coaching and mentorship for eCommerce, dropshipping, freelancing and personal brand building. · 14 services</span></span></span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="cat-body">
+          <ul>
+          <li>eCommerce Business Coaching</li>
+          <li>Dropshipping Mentorship</li>
+          <li>Shopify Training</li>
+          <li>Freelancing Mentorship</li>
+          <li>Online Business Consulting</li>
+          <li>Business Model Development</li>
+          <li>Business Idea Validation</li>
+          <li>Product Research Training</li>
+          <li>Digital Marketing Training</li>
+          <li>Website Design Training</li>
+          <li>Entrepreneurship Education</li>
+          <li>Business Growth Strategy</li>
+          <li>Personal Brand Development</li>
+          <li>Business Launch Planning</li>
+          </ul>
+          <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Business%20Coaching%20and%20Mentorship" target="_blank" rel="noopener">Ask about Business Coaching and Mentorship →</a>
+        </div>
+      </details>
+      <details class="cat" id="cat-10">
+        <summary><span class="c-num">10</span><span><h3>Lead Generation and Client Acquisition</h3><span class="c-meta"><span class="pillar-chip">Build the Business</span><span class="c-tag">Prospecting, outreach and proposals that turn research into clients. · 15 services</span></span></span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="cat-body">
+          <ul>
+          <li>B2B Lead Generation</li>
+          <li>eCommerce Lead Generation</li>
+          <li>Shopify Store Prospecting</li>
+          <li>Business Research</li>
+          <li>Competitor Research</li>
+          <li>Prospect Qualification</li>
+          <li>Email List Building</li>
+          <li>Personalized Cold Email Outreach</li>
+          <li>Client Acquisition Strategy</li>
+          <li>Sales Funnel Development</li>
+          <li>Outreach Campaign Planning</li>
+          <li>Client Proposal Development</li>
+          <li>Freelance Profile Optimization</li>
+          <li>Upwork Proposal Writing</li>
+          <li>Sales Copywriting</li>
+          </ul>
+          <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Lead%20Generation%20and%20Client%20Acquisition" target="_blank" rel="noopener">Ask about Lead Generation and Client Acquisition →</a>
+        </div>
+      </details>
+      <details class="cat" id="cat-11">
+        <summary><span class="c-num">11</span><span><h3>Content and Creative Services</h3><span class="c-meta"><span class="pillar-chip">Grow Sales</span><span class="c-tag">Words and content that sell: product descriptions, landing pages, email, ads and brand storytelling. · 12 services</span></span></span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="cat-body">
+          <ul>
+          <li>eCommerce Content Strategy</li>
+          <li>Social Media Content Planning</li>
+          <li>Marketing Copywriting</li>
+          <li>Product Description Writing</li>
+          <li>Website Copywriting</li>
+          <li>Landing Page Copywriting</li>
+          <li>Email Copywriting</li>
+          <li>Advertising Copywriting</li>
+          <li>Brand Storytelling</li>
+          <li>Content Calendar Development</li>
+          <li>Product Marketing Content</li>
+          <li>Short Form Video Content Strategy</li>
+          </ul>
+          <a class="btn btn-outline" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Content%20and%20Creative%20Services" target="_blank" rel="noopener">Ask about Content and Creative Services →</a>
+        </div>
+      </details>
+      </div>
+
+      <div class="no-results" id="noResults" hidden>
+        <h3>No service matches that search</h3>
+        <p>Try a shorter word, like “Shopify”, “email” or “brand”. Or describe what you need and I’ll tell you honestly whether it’s something I do.</p>
+        <a class="btn btn-purple" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Service%20enquiry%20for%20Omowilly" target="_blank" rel="noopener">Ask about your project →</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-bottom:84px">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Not sure which service you actually need?</h2>
+        <p>That’s normal. Tell me where the business is and what feels stuck, and I’ll point you at the smallest useful first step rather than the biggest package.</p>
+        <div class="cta-actions">
+          <a class="btn btn-white" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Which%20service%20do%20I%20need%3F" target="_blank" rel="noopener">Email me your situation →</a>
+          <a class="btn btn-ghost" href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener">Book a free session</a>
+          <a class="btn btn-ghost" href="https://wa.me/2348134624627" target="_blank" rel="noopener">Message on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= PORTFOLIO ================= -->
+<div class="page" data-page="concepts" hidden>
+  <div class="page-hero">
+    <div class="wrap page-hero-in">
+      <span class="eyebrow"><span class="dot"></span> Portfolio · Selected work</span>
+      <h1>Stores and brands <span class="accent">I have helped build.</span></h1>
+      <p class="lede">Shopify stores and ecommerce brands across fashion, beauty, jewellery, pets, audio and wearable tech. Most featured stores can be opened live, exactly as their customers see them.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="work-grid">
+        <article class="work-card">
+          <a class="work-media" href="https://www.mindkin.co" target="_blank" rel="noopener" aria-label="Visit the Mindkin &amp; Co. store (opens in a new tab)">
+            <img loading="lazy" decoding="async" src="assets/portfolio/mindkin.webp" alt="Mindkin and Co graphic apparel worn on grass" width="1100" height="688">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-niche">Graphic apparel</span></div>
+            <h3>Mindkin &amp; Co.</h3>
+            <p class="work-type">Custom Shopify ecommerce website</p>
+            <a class="work-visit" href="https://www.mindkin.co" target="_blank" rel="noopener">Visit store <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="work-card">
+          <a class="work-media" href="https://www.deadstocks.co" target="_blank" rel="noopener" aria-label="Visit the DeadStock UK store (opens in a new tab)">
+            <img loading="lazy" decoding="async" src="assets/portfolio/deadstock.webp" alt="DeadStock UK streetwear look in front of a graffiti wall" width="1100" height="688">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-niche">Streetwear</span></div>
+            <h3>DeadStock UK</h3>
+            <p class="work-type">Shopify store project</p>
+            <a class="work-visit" href="https://www.deadstocks.co" target="_blank" rel="noopener">Visit store <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="work-card">
+          <a class="work-media" href="https://outl4ndish.com/" target="_blank" rel="noopener" aria-label="Visit the OUTL4NDISH store (opens in a new tab)">
+            <img loading="lazy" decoding="async" src="assets/portfolio/outl4ndish.webp" alt="OUTL4NDISH crystal pendant necklace and earrings" width="1100" height="688">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-niche">Jewellery</span></div>
+            <h3>OUTL4NDISH</h3>
+            <p class="work-type">Store development, product pages, branding, product research and marketing setup</p>
+            <a class="work-visit" href="https://outl4ndish.com/" target="_blank" rel="noopener">Visit store <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="work-card">
+          <a class="work-media" href="https://petbelong.com" target="_blank" rel="noopener" aria-label="Visit the PetBelong store (opens in a new tab)">
+            <img loading="lazy" decoding="async" src="assets/portfolio/petbelong.webp" alt="PetBelong tan tactical dog harness" width="1100" height="688">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-niche">Pets</span></div>
+            <h3>PetBelong</h3>
+            <p class="work-type">Shopify ecommerce website development</p>
+            <a class="work-visit" href="https://petbelong.com" target="_blank" rel="noopener">Visit store <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="work-card">
+          <a class="work-media" href="https://ohrabeauty.com/" target="_blank" rel="noopener" aria-label="Visit the Ohra store (opens in a new tab)">
+            <img loading="lazy" decoding="async" src="assets/portfolio/ohra.webp" alt="Ohra reusable skincare eye mask in its case" width="1100" height="688">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-niche">Beauty and skincare</span></div>
+            <h3>Ohra</h3>
+            <p class="work-type">Shopify store development</p>
+            <a class="work-visit" href="https://ohrabeauty.com/" target="_blank" rel="noopener">Visit store <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="work-card">
+          <a class="work-media" href="https://verbobuds.com" target="_blank" rel="noopener" aria-label="Visit the VerboBuds store (opens in a new tab)">
+            <img loading="lazy" decoding="async" src="assets/portfolio/verbobuds.webp" alt="VerboBuds noise cancelling headphones" width="1100" height="688">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-niche">Audio tech</span></div>
+            <h3>VerboBuds</h3>
+            <p class="work-type">Ecommerce brand project</p>
+            <a class="work-visit" href="https://verbobuds.com" target="_blank" rel="noopener">Visit store <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="work-card">
+          <a class="work-media" href="https://belfar.tech/" target="_blank" rel="noopener" aria-label="Visit the Belfar store (opens in a new tab)">
+            <img loading="lazy" decoding="async" src="assets/portfolio/belfar.webp" alt="Belfar screenless wearable band on a dark background" width="1100" height="688">
+            <span class="work-flag">Pre-launch concept build</span>
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-niche">Wearable tech</span></div>
+            <h3>Belfar</h3>
+            <p class="work-type">Shopify ecommerce website development</p>
+            <a class="work-visit" href="https://belfar.tech/" target="_blank" rel="noopener">Visit store <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="work-card">
+          <a class="work-media" href="https://www.honeybeanmakerie.com" target="_blank" rel="noopener" aria-label="Visit the Honeybean Makerie store (opens in a new tab)">
+            <img loading="lazy" decoding="async" src="assets/portfolio/honeybean.webp" alt="Honeybean Makerie illustrated pattern artwork" width="1100" height="688" style="object-position:78% center">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-niche">Art and pattern licensing</span></div>
+            <h3>Honeybean Makerie</h3>
+            <p class="work-type">Shopify store design and development</p>
+            <a class="work-visit" href="https://www.honeybeanmakerie.com" target="_blank" rel="noopener">Visit store <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="work-card">
+          <div class="work-media">
+            <img loading="lazy" decoding="async" src="assets/portfolio/elovaire.webp" alt="Élovaire Beauty skincare product photography" width="1100" height="688">
+          </div>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-niche">Beauty and skincare</span></div>
+            <h3>Élovaire Beauty</h3>
+            <p class="work-type">Beauty ecommerce brand</p>
+          </div>
+        </article>
+        <article class="work-card">
+          <a class="work-media" href="https://ivarclothing.com" target="_blank" rel="noopener" aria-label="Visit the IVAR Clothing store (opens in a new tab)">
+            <img loading="lazy" decoding="async" src="assets/portfolio/ivar.webp" alt="IVAR Clothing premium menswear winter collection" width="1100" height="688">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-niche">Premium menswear</span></div>
+            <h3>IVAR Clothing</h3>
+            <p class="work-type">Shopify portfolio project</p>
+            <a class="work-visit" href="https://ivarclothing.com" target="_blank" rel="noopener">Visit store <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="work-card">
+          <a class="work-media" href="https://pawvero.shop" target="_blank" rel="noopener" aria-label="Visit the Pawvero store (opens in a new tab)">
+            <img loading="lazy" decoding="async" src="assets/portfolio/pawvero.webp" alt="Pawvero neon green and black dog harness" width="1000" height="1000">
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-niche">Pet gear</span></div>
+            <h3>Pawvero</h3>
+            <p class="work-type">Shopify store development</p>
+            <a class="work-visit" href="https://pawvero.shop" target="_blank" rel="noopener">Visit store <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="work-card">
+          <a class="work-media type-card" href="https://4everyqueen.com/" target="_blank" rel="noopener" aria-label="Visit the 4EveryQueen store (opens in a new tab)">
+            <span><span class="type-name">4EveryQueen</span><span class="type-sub">Women’s fashion</span></span>
+          </a>
+          <div class="work-body">
+            <div class="work-meta"><span class="work-niche">Women’s fashion</span></div>
+            <h3>4EveryQueen</h3>
+            <p class="work-type">Shopify store work</p>
+            <a class="work-visit" href="https://4everyqueen.com/" target="_blank" rel="noopener">Visit store <span class="arr" aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+
+      <div class="more-head">
+        <span class="kicker">More projects</span>
+        <h2>More stores, brands and builds</h2>
+        <p>Further Shopify and ecommerce projects from the Omowilly portfolio. Ask about any of them and I will walk you through the work.</p>
+      </div>
+      <ul class="more-list">
+          <li><b>PureLums</b><span>Shopify ecommerce website development</span></li>
+          <li><b>IvyMae New York</b><span>Shopify store development</span></li>
+          <li><b>WrongTee</b><span>Shopify store development</span></li>
+          <li><b>Missystore</b><span>Shopify store redesign</span></li>
+          <li><b>Pokechella</b><span>Shopify store design</span></li>
+          <li><b>Solrano</b><span>Ecommerce brand project</span></li>
+          <li><b>Caston Coffee</b><span>Coffee ecommerce brand</span></li>
+          <li><b>GreenLeaf Homeware</b><span>Shopify store development</span></li>
+          <li><b>My Damn Shoe Collection</b><span>Shopify store design</span></li>
+          <li><b>ZenKids Boutique</b><span>Ecommerce store setup</span></li>
+          <li><b>ShopEase Commerce</b><span>Ecommerce UI/UX design work</span></li>
+          <li><b>Shopify Phone Case Store Design</b><span>Ecommerce development</span></li>
+          <li><b>Shopify Art Store Design</b><span>Ecommerce website development</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alt" style="padding-bottom:84px">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Your store could be next on this page.</h2>
+        <p>Whether you are launching, redesigning, or fixing a store that should be selling more, it starts with an honest look at where you are and practical ideas you can judge on their merits.</p>
+        <div class="cta-actions">
+          <a class="btn btn-white" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Enquiry%3A%20Shopify%20store%20design" target="_blank" rel="noopener">Start with an email →</a>
+          <a class="btn btn-ghost" href="#/services/cat-1">See store design services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<div class="page" data-page="about" hidden>
+  <div class="page-hero">
+    <div class="wrap page-hero-in">
+      <span class="eyebrow"><span class="dot"></span> About</span>
+      <h1>A brand and business builder, <span class="accent">not just a store designer.</span></h1>
+      <p class="lede">Omowilly exists because a store is never only a website. It is the brand people remember, the system that sells while you sleep, and the business decisions underneath both.</p>
+    </div>
+  </div>
+
+  <section class="about-band">
+    <div class="wrap about-grid">
+      <div>
+        <span class="kicker">About Omowilly</span>
+        <h2>Built by someone who thinks like a store owner</h2>
+        <p>Omowilly is founded by Omobowale Williams, a brand builder, business coach and eCommerce specialist focused on Shopify and WordPress stores.</p>
+        <p>The work sits where design meets business: store structure, branding, visual communication and conversion, treated as one system rather than separate jobs. The goal is a store that does not just look good in a screenshot, but guides a real shopper from first click to confident checkout, and a business behind it that keeps growing after launch day.</p>
+        <p>Every engagement starts the same way, with an honest look at your store and ideas you can judge on their merits.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;margin-top:28px">
+          <a class="btn btn-purple" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Hello%20from%20the%20Omowilly%20website" target="_blank" rel="noopener">Email Omobowale →</a>
+          <a class="btn btn-ghost" href="https://about.me/omobowale.williams" target="_blank" rel="noopener">More about me</a>
+        </div>
+      </div>
+      <div class="about-card">
+        <div class="about-portrait">
+          <img loading="lazy" decoding="async" src="assets/omobowale-portrait.webp" alt="Portrait of Omobowale Williams, founder of Omowilly" width="900" height="873">
+        </div>
+        <div class="about-card-body">
+        <h3>Omobowale Williams</h3>
+        <p class="role">Founder, Omowilly</p>
+        <ul>
+          <li>Brand and business builder for eCommerce founders</li>
+          <li>Shopify and WordPress store specialist</li>
+          <li>Brand strategy, positioning and visual communication</li>
+          <li>Store structure and conversion improvement</li>
+          <li>Digital marketing, email and SEO</li>
+          <li>Business coaching and mentorship</li>
+        </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">How I work</span>
+        <h2>Design, marketing and measurement under one roof</h2>
+        <p>A store works best when design, traffic and data pull in the same direction. These are the platforms I work in, so the pieces connect instead of competing.</p>
+      </div>
+      <div class="tool-groups">
+        <div class="tool-group">
+          <h3>Store and design</h3>
+          <div class="tool-chips"><span>Shopify</span><span>WordPress</span><span>WooCommerce</span><span>Elementor</span><span>Framer</span><span>Webflow</span><span>Figma</span><span>Canva</span></div>
+        </div>
+        <div class="tool-group">
+          <h3>Marketing and email</h3>
+          <div class="tool-chips"><span>Meta Ads</span><span>TikTok Ads</span><span>TikTok Shop</span><span>Pinterest</span><span>Klaviyo</span><span>Mailchimp</span><span>Brevo</span><span>Beehiiv</span></div>
+        </div>
+        <div class="tool-group">
+          <h3>Insight and search</h3>
+          <div class="tool-chips"><span>Google Analytics 4</span><span>Ahrefs</span><span>SEMrush</span><span>BrightLocal</span><span>SEO</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Common questions</span>
+        <h2>Before you reach out</h2>
+      </div>
+      <details class="faq">
+        <summary>Do I need a full redesign, or can we fix specific pages?</summary>
+        <p>Either. Many stores only need focused work on structure, product pages or the homepage. The review will show where the biggest gains are, and we start there rather than rebuilding everything by default.</p>
+      </details>
+      <details class="faq">
+        <summary>What does the store review involve?</summary>
+        <p>Tap <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Store%20review%20request%20for%20Omowilly" target="_blank" rel="noopener">Email me</a> and send your store link. Gmail opens with my address already in the To box. I look through a few key pages as a shopper would, then share practical ideas covering layout, product presentation and anything that may be creating hesitation. There is no obligation to continue after that.</p>
+      </details>
+      <details class="faq">
+        <summary>My store is on WordPress, not Shopify. Can you still help?</summary>
+        <p>Yes. Shopify is the core specialism, but I also build and improve WooCommerce and WordPress stores, plus business websites on Elementor, Framer and Webflow. See the <a href="#/services/cat-3">website design services</a>.</p>
+      </details>
+      <details class="faq">
+        <summary>Will anything change on my live store without my approval?</summary>
+        <p>No. Designs and changes are previewed and agreed with you before they go live. You stay in control of your store at every step.</p>
+      </details>
+      <details class="faq">
+        <summary>How do we start?</summary>
+        <p>Tap <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Store%20review%20request%20for%20Omowilly" target="_blank" rel="noopener">Email me</a> and send your store address and a line about what you sell and what feels stuck, message on <a href="https://wa.me/2348134624627" target="_blank" rel="noopener">WhatsApp</a>, or <a href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener">book a free session</a> and we will talk it through.</p>
+      </details>
+    </div>
+  </section>
+
+  <section style="padding-bottom:84px">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Let’s build the brand and the business.</h2>
+        <p>Whether you are launching your first store or fixing one that should be selling more, the first step is a conversation about where you are and where you want to be.</p>
+        <div class="cta-actions">
+          <a class="btn btn-white" href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener">Book a free session</a>
+          <a class="btn btn-ghost" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Hello%20from%20the%20Omowilly%20website" target="_blank" rel="noopener">Email me instead</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= CONTACT ================= -->
+<div class="page" data-page="contact" hidden>
+  <div class="page-hero">
+    <div class="wrap page-hero-in">
+      <span class="eyebrow"><span class="dot"></span> Contact</span>
+      <h1>Every way to reach me, <span class="accent">in one place.</span></h1>
+      <p class="lede">Email is best for project enquiries, WhatsApp and Telegram for a quick message, and the calendar if you would rather talk it through live. All of my links are gathered here too.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <div class="contact-grid">
+        <div class="contact-card feature">
+          <h3>Start a conversation</h3>
+          <p>Send your store link, what you sell, and what feels stuck. I’ll reply with first impressions and suggested next steps.</p>
+          <p class="gmail-note">The email button opens Gmail in a new tab with my address already in the To box and a few prompts ready to fill in. Just add your store link and send.</p>
+          <div>
+            <a class="btn btn-white" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Project%20enquiry%20for%20Omowilly&amp;body=Hi%20Omobowale%2C%0A%0AHere%20is%20my%20store%20link%3A%20%0AWhat%20I%20sell%3A%20%0AWhat%20I%20need%20help%20with%3A%20%0A" target="_blank" rel="noopener">Email me →</a>
+            <a class="btn btn-ghost" href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener">Book a free session</a>
+            <a class="btn btn-ghost" href="https://wa.me/2348134624627" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <h3>Message me</h3>
+          <p>Prefer chat over email? These reach me directly.</p>
+          <ul class="link-list">
+            <li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Project%20enquiry%20for%20Omowilly" target="_blank" rel="noopener"><span class="l-ic" aria-hidden="true">@</span><span><span class="l-name">Email me</span><span class="l-sub">Opens Gmail, my address prefilled</span></span><span class="l-arrow" aria-hidden="true">→</span></a></li>
+            <li><a href="https://wa.me/2348134624627" target="_blank" rel="noopener"><span class="l-ic" aria-hidden="true">WA</span><span><span class="l-name">WhatsApp</span><span class="l-sub">+234 813 462 4627</span></span><span class="l-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://t.me/omowillytg" target="_blank" rel="noopener"><span class="l-ic" aria-hidden="true">TG</span><span><span class="l-name">Telegram</span><span class="l-sub">t.me/omowillytg</span></span><span class="l-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener"><span class="l-ic" aria-hidden="true">30</span><span><span class="l-name">Book a free session</span><span class="l-sub">30 minutes on Calendly</span></span><span class="l-arrow" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+
+        <div class="contact-card">
+          <h3>My website</h3>
+          <p>More about me and the work behind Omowilly.</p>
+          <ul class="link-list">
+            <li><a href="https://omowilly.com" target="_blank" rel="noopener"><span class="l-ic" aria-hidden="true">OW</span><span><span class="l-name">My Website</span><span class="l-sub">omowilly.com</span></span><span class="l-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://about.me/omobowale.williams" target="_blank" rel="noopener"><span class="l-ic" aria-hidden="true">Ab</span><span><span class="l-name">About Me</span><span class="l-sub">about.me/omobowale.williams</span></span><span class="l-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.upwork.com/freelancers/~01a1c0a7b4a1e40d9a" target="_blank" rel="noopener"><span class="l-ic" aria-hidden="true">Up</span><span><span class="l-name">Hire me on Upwork</span><span class="l-sub">upwork.com/freelancers</span></span><span class="l-arrow" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+
+        <div class="contact-card">
+          <h3>Follow along</h3>
+          <p>Store design, branding and eCommerce thinking, in public.</p>
+          <ul class="link-list">
+            <li><a href="https://www.instagram.com/omoboworks" target="_blank" rel="noopener"><span class="l-ic" aria-hidden="true">IG</span><span><span class="l-name">Instagram</span><span class="l-sub">@omoboworks</span></span><span class="l-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.tiktok.com/@theomowilly" target="_blank" rel="noopener"><span class="l-ic" aria-hidden="true">TT</span><span><span class="l-name">TikTok</span><span class="l-sub">@theomowilly</span></span><span class="l-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://x.com/omowillytg" target="_blank" rel="noopener"><span class="l-ic" aria-hidden="true">X</span><span><span class="l-name">X (Twitter)</span><span class="l-sub">@omowillytg</span></span><span class="l-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://www.linkedin.com/in/omobowale-williams-85a53b1b2/" target="_blank" rel="noopener"><span class="l-ic" aria-hidden="true">in</span><span><span class="l-name">LinkedIn</span><span class="l-sub">Omobowale Williams</span></span><span class="l-arrow" aria-hidden="true">↗</span></a></li>
+            <li><a href="https://youtube.com/@omowillytg" target="_blank" rel="noopener"><span class="l-ic" aria-hidden="true">YT</span><span><span class="l-name">YouTube</span><span class="l-sub">@omowillytg</span></span><span class="l-arrow" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" style="padding-bottom:84px">
+    <div class="wrap">
+      <div class="cta">
+        <h2>Ready when you are.</h2>
+        <p>One email with your store link is enough to start. You will get honest first impressions and a suggested next step, with no obligation attached.</p>
+        <div class="cta-actions">
+          <a class="btn btn-white" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Project%20enquiry%20for%20Omowilly" target="_blank" rel="noopener">Start a project by email →</a>
+          <a class="btn btn-ghost" href="https://wa.me/2348134624627" target="_blank" rel="noopener">Message on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="wordmark" href="#/home" aria-label="Omowilly home"><img class="mark" src="assets/omowilly-logo.png" alt="" width="500" height="500"><span>Omowilly</span></a>
+        <p>Omobowale Williams, brand and business builder for eCommerce founders. Shopify store design at the core, with branding, marketing and business systems around it.</p>
+        <div class="foot-icons" aria-label="Contact and social links">
+          <a class="icon-link" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Project%20enquiry%20for%20Omowilly" target="_blank" rel="noopener" aria-label="Email me (opens in a new tab)" data-tip="Email me"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5.5A2.5 2.5 0 0 1 5.5 3h13A2.5 2.5 0 0 1 21 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-13Zm2.6-.9L12 10l6.4-5.4H5.6ZM19 7.3l-6.2 5.2a1.3 1.3 0 0 1-1.6 0L5 7.3V19h14V7.3Z"/></svg></a>
+          <a class="icon-link" href="https://wa.me/2348134624627" target="_blank" rel="noopener" aria-label="WhatsApp (opens in a new tab)" data-tip="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.5a9.4 9.4 0 0 0-8 14.3L2.6 21.4l4.7-1.3A9.5 9.5 0 1 0 12 2.5Zm0 17.1a7.6 7.6 0 0 1-3.9-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A7.6 7.6 0 1 1 12 19.6Zm4.2-5.7c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.2 6.2 0 0 1-3-2.7c-.2-.4.2-.4.6-1.2a.5.5 0 0 0 0-.5l-.7-1.8c-.2-.5-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9a11.4 11.4 0 0 0 4.4 4c1.6.8 2 .9 2.7.7.4 0 1.3-.5 1.5-1 .2-.5.2-.9.1-1l-.4-.2Z"/></svg></a>
+          <a class="icon-link" href="https://t.me/omowillytg" target="_blank" rel="noopener" aria-label="Telegram (opens in a new tab)" data-tip="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21.9 4.4 18.8 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.3.3-.5.5-1 .5l.4-4.7L18.2 6.6c.4-.3-.1-.5-.6-.2L7.2 12.9 2.7 11.5c-1-.3-1-1 .2-1.4l17.5-6.8c.8-.3 1.5.2 1.5 1.1Z"/></svg></a>
+          <a class="icon-link" href="https://www.instagram.com/omoboworks" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)" data-tip="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9 0 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3 0-1.6.1-4.9.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9 0-1.3-.1-1.6-.1-4.8s0-3.6.1-4.8C2.4 4 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2Zm0 3.1a6.7 6.7 0 1 0 0 13.4 6.7 6.7 0 0 0 0-13.4Zm0 11a4.4 4.4 0 1 1 0-8.7 4.4 4.4 0 0 1 0 8.7Zm6.9-11.4a1.6 1.6 0 1 0 0 3.1 1.6 1.6 0 0 0 0-3.1Z"/></svg></a>
+          <a class="icon-link" href="https://www.tiktok.com/@theomowilly" target="_blank" rel="noopener" aria-label="TikTok (opens in a new tab)" data-tip="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16.6 3c.4 2.3 1.9 3.9 4.4 4.1v3c-1.6 0-3.1-.5-4.4-1.4v6.5a6.1 6.1 0 1 1-6.1-6.1c.3 0 .7 0 1 .1v3.2a3 3 0 1 0 2 2.8V3h3.1Z"/></svg></a>
+          <a class="icon-link" href="https://x.com/omowillytg" target="_blank" rel="noopener" aria-label="X (Twitter) (opens in a new tab)" data-tip="X (Twitter)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.8 3h3l-6.7 7.7L22 21h-6.2l-4.8-6.3L5.4 21h-3l7.2-8.2L2 3h6.4l4.4 5.8L17.8 3Zm-1.1 16.1h1.7L7.4 4.8H5.6l11.1 14.3Z"/></svg></a>
+          <a class="icon-link" href="https://www.linkedin.com/in/omobowale-williams-85a53b1b2/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)" data-tip="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6 0h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9V9Z"/></svg></a>
+          <a class="icon-link" href="https://youtube.com/@omowillytg" target="_blank" rel="noopener" aria-label="YouTube (opens in a new tab)" data-tip="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.8 4.8 12 4.8 12 4.8s-6.8 0-8.5.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1.2 12a29 29 0 0 0 .3 4.8 2.8 2.8 0 0 0 2 2c1.7.4 8.5.4 8.5.4s6.8 0 8.5-.4a2.8 2.8 0 0 0 2-2 29 29 0 0 0 .3-4.8 29 29 0 0 0-.3-4.8ZM9.8 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+          <a class="icon-link" href="https://www.upwork.com/freelancers/~01a1c0a7b4a1e40d9a" target="_blank" rel="noopener" aria-label="Upwork (opens in a new tab)" data-tip="Upwork"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><text x="12" y="16.5" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="10.5" font-weight="700" fill="currentColor">Up</text></svg></a>
+          <a class="icon-link" href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener" aria-label="Book a free session on Calendly (opens in a new tab)" data-tip="Book a free session on Calendly"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 2v2.5H5.5A2.5 2.5 0 0 0 3 7v12.5A2.5 2.5 0 0 0 5.5 22h13a2.5 2.5 0 0 0 2.5-2.5V7a2.5 2.5 0 0 0-2.5-2.5H17V2h-2.5v2.5h-5V2H7Zm12 8v9.5H5V10h14ZM7.5 12.5v3h3v-3h-3Zm4.5 0v3h3v-3h-3Z"/></svg></a>
+          <a class="icon-link" href="https://omowilly.com" target="_blank" rel="noopener" aria-label="My website (opens in a new tab)" data-tip="My website"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm7.9 6h-3a15.6 15.6 0 0 0-1.4-3.6A8 8 0 0 1 19.9 8ZM12 4.1c.8 1 1.9 2.3 2.5 3.9h-5C10.1 6.4 11.2 5.1 12 4.1ZM8.5 4.4A15.6 15.6 0 0 0 7.1 8h-3a8 8 0 0 1 4.4-3.6ZM4.2 10h2.7a16.8 16.8 0 0 0 0 4H4.2a8 8 0 0 1 0-4Zm15.7 4h-2.7a16.8 16.8 0 0 0 0-4h2.7a8 8 0 0 1 0 4Zm-10.9 0a14.8 14.8 0 0 1 0-4h5a14.8 14.8 0 0 1 0 4H9ZM4.1 16h3c.3 1.3.8 2.5 1.4 3.6A8 8 0 0 1 4.1 16ZM12 19.9c-.8-1-1.9-2.3-2.5-3.9h5c-.6 1.6-1.7 2.9-2.5 3.9Zm3.5-.3c.6-1.1 1.1-2.3 1.4-3.6h3a8 8 0 0 1-4.4 3.6Z"/></svg></a>
+          <a class="icon-link" href="https://about.me/omobowale.williams" target="_blank" rel="noopener" aria-label="About Me (opens in a new tab)" data-tip="About Me"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2.2c-4 0-7.5 2-7.5 4.6V21h15v-2.2c0-2.6-3.5-4.6-7.5-4.6Z"/></svg></a>
+        </div>
+      </div>
+      <nav aria-label="Footer pages">
+        <h3>Pages</h3>
+        <ul class="foot-col">
+          <li><a href="#/home">Home</a></li>
+          <li><a href="#/services">Services</a></li>
+          <li><a href="#/concepts">Portfolio</a></li>
+          <li><a href="#/about">About</a></li>
+          <li><a href="#/contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="foot-cta">
+        <h3>Start a project</h3>
+        <p>Send your store link and what feels stuck. The email button opens Gmail with my address already in the To box.</p>
+        <a class="foot-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=williamsomobowale07%40gmail.com&amp;su=Project%20enquiry%20for%20Omowilly" target="_blank" rel="noopener">Email me →</a>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>Omowilly · Founded by Omobowale Williams</span>
+      <span>Build the store · Build the brand · Grow sales · Build the business</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta" aria-label="Quick contact">
+  <a class="btn btn-purple" href="https://calendly.com/williamsomobowale07/30min" target="_blank" rel="noopener">Book a free session</a>
+  <a class="btn btn-ghost" href="https://wa.me/2348134624627" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script>
+// ---------- Page routing (Home / Services / Concepts / About / Contact) ----------
+(function(){
+  var pages = Array.prototype.slice.call(document.querySelectorAll('.page'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('[data-nav]'));
+  var titles = {
+    home: 'Omowilly — Brand & Business Builder for eCommerce Founders',
+    services: 'Services — Omowilly',
+    concepts: 'Portfolio — Omowilly',
+    about: 'About Omobowale Williams — Omowilly',
+    contact: 'Contact — Omowilly'
+  };
+  var current = null;
+  function parse(){
+    var h = (location.hash || '').replace(/^#\/?/, '');
+    var parts = h.split('/');
+    var page = parts[0] || 'home';
+    if(!titles[page]) page = 'home';
+    return { page: page, target: parts[1] || '' };
+  }
+  function show(){
+    var route = parse();
+    var changed = route.page !== current;
+    current = route.page;
+    pages.forEach(function(p){ p.hidden = p.getAttribute('data-page') !== route.page; });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('data-nav') === route.page) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+    document.title = titles[route.page];
+    if(route.target){
+      var el = document.getElementById(route.target);
+      if(el){
+        if(el.tagName === 'DETAILS') el.open = true;
+        setTimeout(function(){
+          var header = document.querySelector('.nav');
+          var offset = (header ? header.offsetHeight : 0) + 14;
+          window.scrollTo(0, el.getBoundingClientRect().top + window.pageYOffset - offset);
+        }, 30);
+        return;
+      }
+    }
+    if(changed) window.scrollTo({top:0, left:0, behavior:'instant'});
+  }
+  window.addEventListener('hashchange', show);
+  document.addEventListener('click', function(e){
+    var a = e.target.closest ? e.target.closest('a[href^="#/"]') : null;
+    if(!a) return;
+    if(a.getAttribute('href') === (location.hash || '#/home')){
+      e.preventDefault();
+      show();
+      if(!parse().target) window.scrollTo({top:0, behavior:'smooth'});
+    }
+  });
+  show();
+})();
+
+// ---------- Service catalogue search ----------
+(function(){
+  var input = document.getElementById('serviceSearch');
+  if(!input) return;
+  var clearBtn = document.getElementById('searchClear');
+  var status = document.getElementById('searchStatus');
+  var noResults = document.getElementById('noResults');
+  var cats = Array.prototype.slice.call(document.querySelectorAll('.cat'));
+  var totalItems = 0;
+  cats.forEach(function(cat){
+    cat._items = Array.prototype.slice.call(cat.querySelectorAll('.cat-body li'));
+    cat._title = cat.querySelector('h3').textContent.toLowerCase();
+    cat._items.forEach(function(li){ li._text = li.textContent; totalItems++; });
+  });
+  function defaultStatus(){
+    status.innerHTML = 'Showing <strong>' + totalItems + ' services</strong> across <strong>' + cats.length + ' categories</strong>. Open a category, or search above.';
+  }
+  function escapeRegExp(s){ return s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+  function run(){
+    var q = input.value.trim().toLowerCase();
+    clearBtn.hidden = !q;
+    if(!q){
+      cats.forEach(function(cat){
+        cat.hidden = false;
+        cat._items.forEach(function(li){ li.hidden = false; li.textContent = li._text; });
+      });
+      noResults.hidden = true;
+      defaultStatus();
+      return;
+    }
+    var re = new RegExp('(' + escapeRegExp(q) + ')', 'ig');
+    var matchedItems = 0, matchedCats = 0;
+    cats.forEach(function(cat){
+      var titleMatch = cat._title.indexOf(q) !== -1;
+      var visible = 0;
+      cat._items.forEach(function(li){
+        var hit = titleMatch || li._text.toLowerCase().indexOf(q) !== -1;
+        li.hidden = !hit;
+        if(hit){
+          visible++;
+          li.innerHTML = li._text.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(re, '<mark>$1</mark>');
+        } else {
+          li.textContent = li._text;
+        }
+      });
+      cat.hidden = visible === 0;
+      if(visible){ matchedCats++; matchedItems += visible; cat.open = true; }
+    });
+    noResults.hidden = matchedItems !== 0;
+    status.innerHTML = matchedItems
+      ? 'Found <strong>' + matchedItems + (matchedItems === 1 ? ' service' : ' services') + '</strong> in <strong>' + matchedCats + (matchedCats === 1 ? ' category' : ' categories') + '</strong> for “' + q.replace(/</g,'&lt;') + '”.'
+      : 'No services match “' + q.replace(/</g,'&lt;') + '”.';
+  }
+  input.addEventListener('input', run);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && input.value){ input.value = ''; run(); }
+  });
+  clearBtn.addEventListener('click', function(){ input.value = ''; run(); input.focus(); });
+  document.getElementById('expandAll').addEventListener('click', function(){
+    cats.forEach(function(cat){ if(!cat.hidden) cat.open = true; });
+  });
+  document.getElementById('collapseAll').addEventListener('click', function(){
+    cats.forEach(function(cat){ cat.open = false; });
+  });
+  defaultStatus();
+})();
+
+
+// ---------- Self check ----------
+(function(){
+  var options = Array.prototype.slice.call(document.querySelectorAll('.check-opt'));
+  var title = document.getElementById('checkTitle');
+  var text = document.getElementById('checkText');
+  var list = document.getElementById('checkList');
+  var cta = document.getElementById('checkCta');
+  if(!options.length || !title) return;
+  var gmailBase = 'https://mail.google.com/mail/?view=cm&fs=1&to=williamsomobowale07%40gmail.com'
+    + '&su=' + encodeURIComponent('Store review request for Omowilly');
+  function updateCta(chosen){
+    if(!cta) return;
+    var lines = ['Hi Omobowale,', '', 'Here is my store link: ', 'What I sell: '];
+    if(chosen.length){
+      lines.push('What feels stuck:');
+      chosen.forEach(function(o){ lines.push('- ' + o.textContent.trim()); });
+    } else {
+      lines.push('What feels stuck: ');
+    }
+    cta.href = gmailBase + '&body=' + encodeURIComponent(lines.join('\n'));
+    cta.textContent = chosen.length ? 'Email me these issues \u2192' : 'Email me your store link \u2192';
+  }
+  function render(){
+    var chosen = options.filter(function(o){ return o.getAttribute('aria-pressed') === 'true'; });
+    list.innerHTML = '';
+    updateCta(chosen);
+    if(!chosen.length){
+      title.textContent = 'Your starting point';
+      text.textContent = 'Nothing selected yet. Choose one or two things above and this panel will point to the highest value fixes first.';
+      return;
+    }
+    title.textContent = chosen.length === 1 ? 'Start here' : 'Your priority fixes';
+    text.textContent = chosen.length <= 2
+      ? 'Good news: this is focused work, not a rebuild. Here is where I would begin.'
+      : 'That is a pattern, not a single problem. These fixes work best done together, in this order.';
+    chosen.slice(0, 4).forEach(function(o){
+      var li = document.createElement('li');
+      li.textContent = o.getAttribute('data-fix');
+      list.appendChild(li);
+    });
+    if(chosen.length > 4){
+      var li = document.createElement('li');
+      li.textContent = 'Plus ' + (chosen.length - 4) + ' more we can walk through on your review.';
+      list.appendChild(li);
+    }
+  }
+  options.forEach(function(o){
+    o.addEventListener('click', function(){
+      o.setAttribute('aria-pressed', o.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+      render();
+    });
+  });
+})();
+</script>
+</body>
+</html>
